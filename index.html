@@ -276,6 +276,31 @@
  .gallery-foot span:last-child{width:100%}
 }
 
+
+/* PROCESSO COM IMAGEM DE FUNDO — CONTINUIDADE VISUAL DO HERO */
+#processo{
+  position:relative;
+  isolation:isolate;
+  background:
+    linear-gradient(90deg,rgba(16,17,14,.97) 0%,rgba(16,17,14,.88) 43%,rgba(16,17,14,.74) 100%),
+    linear-gradient(0deg,rgba(16,17,14,.92) 0%,rgba(16,17,14,.48) 55%,rgba(16,17,14,.82) 100%),
+    url("images/202104072159.jpg") center 42% / cover no-repeat;
+}
+#processo .tag,
+#processo .process-head h2,
+#processo .process-head p,
+#processo .step,
+#processo .steps{position:relative}
+#processo .step{border-color:rgba(238,238,222,.25)}
+@media(max-width:650px){
+  #processo{
+    background:
+      linear-gradient(90deg,rgba(16,17,14,.94),rgba(16,17,14,.84)),
+      linear-gradient(0deg,rgba(16,17,14,.96),rgba(16,17,14,.55)),
+      url("images/202104072159.jpg") center / cover no-repeat;
+  }
+}
+
 </style>
 </head>
 <body>
