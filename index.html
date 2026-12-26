@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <meta name="description" content="Messano Tattoo — arte na pele, projetos autorais e tatuagens personalizadas. Conheça o portfólio e solicite seu orçamento.">
+  <title>Messano Tattoo — Arte na pele</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#11110f;--panel:#1a1a17;--ink:#f3f0e9;--muted:#a7a49b;--line:#34342e;--accent:#c3a77b;--max:1240px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}.wrap{width:min(var(--max),calc(100% - 48px));margin:auto}.eyebrow{color:var(--accent);font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:700}.section{padding:110px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:42px}.section-head h2{font:600 clamp(2.5rem,5vw,4.5rem)/.98 Oswald,sans-serif;text-transform:uppercase;margin:12px 0 0;letter-spacing:-.025em}.section-head p{max-width:390px;color:var(--muted);line-height:1.7;margin:0}
+    header{position:fixed;z-index:20;inset:0 0 auto;background:#11110feF;border-bottom:1px solid #ffffff12;backdrop-filter:blur(14px)}.nav{height:78px;display:flex;align-items:center;justify-content:space-between}.brand{font:600 1.55rem Oswald,sans-serif;letter-spacing:.04em;text-transform:uppercase}.brand span{color:var(--accent)}.nav-links{display:flex;align-items:center;gap:30px;font-size:.82rem;color:#d0cdc5}.nav-links a:hover{color:var(--accent)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:14px 21px;border:1px solid var(--accent);background:var(--accent);color:#171612;font-size:.75rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;transition:.2s;cursor:pointer}.nav-cta:hover,.btn:hover{background:transparent;color:var(--accent)}.menu-toggle{display:none;background:none;border:0;color:var(--ink);font-size:1.7rem}
+    .hero{min-height:760px;height:min(920px,100svh);position:relative;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,#11110ff2 0%,#11110fc9 43%,#11110f30 100%),linear-gradient(0deg,#11110f 0%,transparent 38%),url("images/202104072159.jpg") center 38%/cover}.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 70%,#11110f45)}.hero-content{position:relative;z-index:1;padding-top:70px;max-width:760px}.hero h1{font:600 clamp(4rem,10vw,8.7rem)/.86 Oswald,sans-serif;text-transform:uppercase;letter-spacing:-.045em;margin:22px 0}.hero h1 span{color:var(--accent);display:block}.hero-copy{max-width:490px;color:#c5c1b8;line-height:1.8;font-size:1rem;margin:26px 0 34px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn-outline{background:transparent;color:var(--ink);border-color:#77756c}.btn-outline:hover{border-color:var(--accent);color:var(--accent)}.hero-note{position:absolute;z-index:1;right:0;bottom:100px;writing-mode:vertical-rl;color:#d4c7b1;font-size:.67rem;letter-spacing:.25em;text-transform:uppercase}
+    .intro-grid{display:grid;grid-template-columns:1fr 1fr;gap:90px;align-items:center}.intro-image{height:570px;position:relative}.intro-image img{width:100%;height:100%;object-fit:cover;filter:grayscale(100%)}.intro-image:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--accent);z-index:-1}.intro-copy h2{font:600 clamp(2.8rem,5vw,5rem)/.98 Oswald,sans-serif;text-transform:uppercase;margin:15px 0 24px}.intro-copy p{color:var(--muted);line-height:1.9}.signature{font:italic 1.6rem Georgia,serif;color:var(--accent);margin-top:30px}
+    .portfolio{background:#171714}.filters{display:flex;gap:9px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:transparent;color:var(--muted);padding:10px 17px;font-size:.73rem;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.filter.active,.filter:hover{border-color:var(--accent);color:var(--accent)}.gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.work{position:relative;overflow:hidden;background:#252520;aspect-ratio:3/4;cursor:pointer}.work:nth-child(5n+2),.work:nth-child(5n+4){aspect-ratio:4/5}.work img{width:100%;height:100%;object-fit:cover;transition:transform .6s,filter .4s;filter:saturate(.78)}.work:hover img{transform:scale(1.06);filter:saturate(1)}.work:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,#0009);pointer-events:none}.work-label{position:absolute;z-index:1;left:17px;bottom:17px;font-size:.68rem;letter-spacing:.16em;text-transform:uppercase}.gallery-more{text-align:center;margin-top:38px;color:var(--muted);font-size:.82rem}
+    .styles-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.style{padding:30px 26px 30px 0;border-bottom:1px solid var(--line);display:flex;gap:18px;align-items:start}.style-no{color:var(--accent);font:1rem Oswald,sans-serif}.style h3{font:500 1.55rem Oswald,sans-serif;text-transform:uppercase;margin:0 0 8px}.style p{color:var(--muted);font-size:.84rem;line-height:1.7;margin:0;max-width:290px}
+    .process{background:#1a1a17}.process-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}.step{background:#1a1a17;padding:34px;min-height:220px}.step b{font:2.8rem Oswald,sans-serif;color:var(--accent)}.step h3{font:500 1.35rem Oswald,sans-serif;text-transform:uppercase;margin:22px 0 10px}.step p{color:var(--muted);font-size:.86rem;line-height:1.7;margin:0}
+    .care-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.care-card{border-top:1px solid var(--line);padding-top:24px}.care-card h3{font:500 1.8rem Oswald,sans-serif;text-transform:uppercase}.care-card li{color:var(--muted);line-height:1.9;margin:8px 0}
+    .contact{background:#1a1a17}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px}.contact h2{font:600 clamp(3.4rem,7vw,6.5rem)/.9 Oswald,sans-serif;text-transform:uppercase;margin:18px 0}.contact h2 span{color:var(--accent)}.contact-copy{color:var(--muted);line-height:1.8;max-width:420px}.socials{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.social{border:1px solid var(--line);padding:13px 18px;font-size:.76rem;text-transform:uppercase;letter-spacing:.08em}.social:hover{border-color:var(--accent);color:var(--accent)}form{display:grid;gap:14px}.field{display:grid;gap:8px}.field label{font-size:.7rem;letter-spacing:.13em;text-transform:uppercase;color:var(--muted)}.field input,.field textarea,.field select{width:100%;background:#11110f;border:1px solid var(--line);padding:15px;color:var(--ink);outline:none}.field input:focus,.field textarea:focus{border-color:var(--accent)}.field textarea{min-height:120px;resize:vertical}form .btn{width:100%;margin-top:5px}.form-note{font-size:.72rem;color:var(--muted);line-height:1.6}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.75rem}.footer-row{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-brand{font:500 1.2rem Oswald,sans-serif;color:var(--ink);letter-spacing:.04em}
+    .wa-float{position:fixed;z-index:30;right:24px;bottom:24px;width:58px;height:58px;border-radius:50%;background:#25d366;color:#082b15;display:grid;place-items:center;box-shadow:0 8px 30px #0008;font-size:1.5rem}.lightbox{position:fixed;z-index:50;inset:0;background:#000e;display:none;place-items:center;padding:30px}.lightbox.open{display:grid}.lightbox img{max-width:min(90vw,900px);max-height:85vh;object-fit:contain}.lightbox button{position:absolute;top:20px;right:24px;background:none;border:0;color:white;font-size:2.4rem;cursor:pointer}
+    @media(max-width:850px){.nav-links{display:none;position:absolute;top:78px;left:0;right:0;background:#171714;padding:24px;flex-direction:column;align-items:flex-start;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.menu-toggle{display:block}.nav-cta{display:none}.hero{min-height:700px;height:88svh;background-position:58% center}.hero h1{font-size:clamp(4rem,15vw,7rem)}.section{padding:82px 0}.intro-grid,.contact-grid{grid-template-columns:1fr;gap:45px}.intro-image{height:440px;margin-right:18px}.gallery{grid-template-columns:repeat(2,1fr);gap:9px}.styles-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:1fr}.step{min-height:unset}.section-head{align-items:start;flex-direction:column}.care-grid{gap:30px}}
+    @media(max-width:520px){.wrap{width:min(var(--max),calc(100% - 34px))}.nav{height:68px}.nav-links{top:68px}.brand{font-size:1.35rem}.hero{min-height:660px;height:90svh;background-position:60% center}.hero-content{padding-top:50px}.hero h1{font-size:4.25rem}.hero-copy{font-size:.9rem}.hero-note{display:none}.section{padding:68px 0}.intro-image{height:360px}.styles-grid{grid-template-columns:1fr}.style{padding:22px 0}.care-grid{grid-template-columns:1fr}.gallery{gap:7px}.work-label{left:10px;bottom:10px;font-size:.58rem}.contact h2{font-size:4rem}.footer-row{align-items:flex-start;flex-direction:column}.wa-float{right:16px;bottom:16px;width:54px;height:54px}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+  </style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#inicio">MESSANO <span>TATTOO</span></a>
+  <nav class="nav-links" id="navLinks"><a href="#inicio">Início</a><a href="#sobre">O artista</a><a href="#portfolio">Portfólio</a><a href="#estilos">Estilos</a><a href="#cuidados">Cuidados</a><a href="#contato">Contato</a></nav>
+  <a class="nav-cta" href="#contato">Solicitar orçamento ↗</a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+</div></header>
+<main>
+<section class="hero" id="inicio"><div class="wrap hero-content">
+  <div class="eyebrow">Messano Tattoo · Arte autoral</div>
+  <h1>Sua história.<span>Na pele.</span></h1>
+  <p class="hero-copy">Mais do que tatuagens, criamos peças que carregam identidade. Explore os trabalhos, encontre sua inspiração e vamos tirar sua ideia do papel.</p>
+  <div class="hero-actions"><a class="btn" href="#portfolio">Explorar portfólio ↗</a><a class="btn btn-outline" href="#contato">Quero tatuar</a></div>
+</div><div class="hero-note">Arte • Identidade • Expressão</div></section>
+<section class="section" id="sobre"><div class="wrap intro-grid">
+  <div class="intro-image"><img src="images/202104072186.jpg" alt="Trabalho de tatuagem do portfólio Messano Tattoo" loading="lazy"></div>
+  <div class="intro-copy"><div class="eyebrow">O artista</div><h2>Arte que conta<br>quem você é.</h2>
+  <p>Na Messano Tattoo, cada projeto começa com uma conversa. A ideia é entender o que você quer expressar e transformar essa referência em uma tatuagem pensada para você.</p>
+  <p>Do primeiro esboço aos detalhes finais, cada etapa recebe atenção para criar um trabalho com personalidade, cuidado e significado.</p><div class="signature">Messano Tattoo</div></div>
+</div></section>
+<section class="section portfolio" id="portfolio"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Trabalhos selecionados</div><h2>Portfólio</h2></div><p>Um pouco do que já saiu da ideia e ganhou vida na pele. Toque em uma imagem para visualizar em tamanho maior.</p></div>
+  <div class="filters" id="filters"><button class="filter active" data-filter="all">Todos os trabalhos</button></div>
+  <div class="gallery" id="gallery">
+    <button class="work" data-image="images/202104072159.jpg" aria-label="Ampliar trabalho 1"><img src="images/202104072159.jpg" alt="Trabalho de tatuagem 1" loading="lazy"><span class="work-label">Messano Tattoo · 01</span></button>
+    <button class="work" data-image="images/202104072186.jpg" aria-label="Ampliar trabalho 2"><img src="images/202104072186.jpg" alt="Trabalho de tatuagem 2" loading="lazy"><span class="work-label">Messano Tattoo · 02</span></button>
+    <button class="work" data-image="images/202104072188.jpg" aria-label="Ampliar trabalho 3"><img src="images/202104072188.jpg" alt="Trabalho de tatuagem 3" loading="lazy"><span class="work-label">Messano Tattoo · 03</span></button>
+    <button class="work" data-image="images/202104072199.jpg" aria-label="Ampliar trabalho 4"><img src="images/202104072199.jpg" alt="Trabalho de tatuagem 4" loading="lazy"><span class="work-label">Messano Tattoo · 04</span></button>
+    <button class="work" data-image="images/202104072218.jpg" aria-label="Ampliar trabalho 5"><img src="images/202104072218.jpg" alt="Trabalho de tatuagem 5" loading="lazy"><span class="work-label">Messano Tattoo · 05</span></button>
+    <button class="work" data-image="images/202104072234.jpg" aria-label="Ampliar trabalho 6"><img src="images/202104072234.jpg" alt="Trabalho de tatuagem 6" loading="lazy"><span class="work-label">Messano Tattoo · 06</span></button>
+    <button class="work" data-image="images/202104072237.jpg" aria-label="Ampliar trabalho 7"><img src="images/202104072237.jpg" alt="Trabalho de tatuagem 7" loading="lazy"><span class="work-label">Messano Tattoo · 07</span></button>
+    <button class="work" data-image="images/202104072238.jpg" aria-label="Ampliar trabalho 8"><img src="images/202104072238.jpg" alt="Trabalho de tatuagem 8" loading="lazy"><span class="work-label">Messano Tattoo · 08</span></button>
+    <button class="work" data-image="images/202104072254.jpg" aria-label="Ampliar trabalho 9"><img src="images/202104072254.jpg" alt="Trabalho de tatuagem 9" loading="lazy"><span class="work-label">Messano Tattoo · 09</span></button>
+    <button class="work" data-image="images/202104072255.jpg" aria-label="Ampliar trabalho 10"><img src="images/202104072255.jpg" alt="Trabalho de tatuagem 10" loading="lazy"><span class="work-label">Messano Tattoo · 10</span></button>
+    <button class="work" data-image="images/202209220543T.jpg" aria-label="Ampliar trabalho 11"><img src="images/202209220543T.jpg" alt="Trabalho de tatuagem 11" loading="lazy"><span class="work-label">Messano Tattoo · 11</span></button>
+    <button class="work" data-image="images/202209220611T.jpg" aria-label="Ampliar trabalho 12"><img src="images/202209220611T.jpg" alt="Trabalho de tatuagem 12" loading="lazy"><span class="work-label">Messano Tattoo · 12</span></button>
+    <button class="work" data-image="images/202209220701T.jpg" aria-label="Ampliar trabalho 13"><img src="images/202209220701T.jpg" alt="Trabalho de tatuagem 13" loading="lazy"><span class="work-label">Messano Tattoo · 13</span></button>
+    <button class="work" data-image="images/202209220815T.jpg" aria-label="Ampliar trabalho 14"><img src="images/202209220815T.jpg" alt="Trabalho de tatuagem 14" loading="lazy"><span class="work-label">Messano Tattoo · 14</span></button>
+    <button class="work" data-image="images/202209220861T.jpg" aria-label="Ampliar trabalho 15"><img src="images/202209220861T.jpg" alt="Trabalho de tatuagem 15" loading="lazy"><span class="work-label">Messano Tattoo · 15</span></button>
+    <button class="work" data-image="images/202209220874T.jpg" aria-label="Ampliar trabalho 16"><img src="images/202209220874T.jpg" alt="Trabalho de tatuagem 16" loading="lazy"><span class="work-label">Messano Tattoo · 16</span></button>
+    <button class="work" data-image="images/202209220893T.jpg" aria-label="Ampliar trabalho 17"><img src="images/202209220893T.jpg" alt="Trabalho de tatuagem 17" loading="lazy"><span class="work-label">Messano Tattoo · 17</span></button>
+    <button class="work" data-image="images/202209220905T.jpg" aria-label="Ampliar trabalho 18"><img src="images/202209220905T.jpg" alt="Trabalho de tatuagem 18" loading="lazy"><span class="work-label">Messano Tattoo · 18</span></button>
+    <button class="work" data-image="images/202209220928T.jpg" aria-label="Ampliar trabalho 19"><img src="images/202209220928T.jpg" alt="Trabalho de tatuagem 19" loading="lazy"><span class="work-label">Messano Tattoo · 19</span></button>
+    <button class="work" data-image="images/202209220959T.jpg" aria-label="Ampliar trabalho 20"><img src="images/202209220959T.jpg" alt="Trabalho de tatuagem 20" loading="lazy"><span class="work-label">Messano Tattoo · 20</span></button>
+  </div><p class="gallery-more">Cada trabalho é único. Seu próximo projeto pode estar aqui.</p>
+</div></section>
+<section class="section" id="estilos"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Encontre sua linguagem</div><h2>Estilos & possibilidades</h2></div><p>Referências ajudam a encontrar o caminho. O desenho final é desenvolvido em conjunto, respeitando sua ideia e o local da tatuagem.</p></div>
+  <div class="styles-grid">
+    <article class="style"><span class="style-no">01</span><div><h3>Blackwork</h3><p>Contraste, preenchimentos e composições marcantes em preto.</p></div></article>
+    <article class="style"><span class="style-no">02</span><div><h3>Realismo</h3><p>Texturas, profundidade e atenção aos detalhes.</p></div></article>
+    <article class="style"><span class="style-no">03</span><div><h3>Fineline</h3><p>Traços delicados, precisão e desenhos minimalistas.</p></div></article>
+    <article class="style"><span class="style-no">04</span><div><h3>Old School</h3><p>Referências clássicas, linhas fortes e personalidade.</p></div></article>
+    <article class="style"><span class="style-no">05</span><div><h3>Oriental</h3><p>Composições inspiradas em elementos tradicionais orientais.</p></div></article>
+    <article class="style"><span class="style-no">06</span><div><h3>Projeto autoral</h3><p>Uma criação exclusiva construída a partir da sua referência.</p></div></article>
+  </div>
+</div></section>
+<section class="section process"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Do primeiro contato ao resultado</div><h2>Como funciona</h2></div><p>Um processo simples para transformar sua ideia em um projeto bem planejado.</p></div>
+  <div class="process-grid">
+    <article class="step"><b>01</b><h3>Conte sua ideia</h3><p>Envie referências, explique o que imaginou e indique a região do corpo.</p></article>
+    <article class="step"><b>02</b><h3>Planejamos juntos</h3><p>Conversamos sobre tamanho, estilo, composição e os próximos passos.</p></article>
+    <article class="step"><b>03</b><h3>Hora de tatuar</h3><p>Com o projeto alinhado, combinamos os detalhes para o dia da sessão.</p></article>
+  </div>
+</div></section>
+<section class="section" id="cuidados"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Sua tatuagem merece cuidado</div><h2>Cuidados essenciais</h2></div><p>As orientações específicas devem ser confirmadas diretamente com o tatuador, considerando sua pele e o trabalho realizado.</p></div>
+  <div class="care-grid">
+    <article class="care-card"><div class="eyebrow">Antes da sessão</div><h3>Prepare-se</h3><ul><li>Descanse bem e faça uma refeição antes da sessão.</li><li>Mantenha-se hidratado e evite consumir álcool.</li><li>Use roupas confortáveis que facilitem o acesso à região.</li><li>Avise sobre alergias, sensibilidades ou dúvidas relevantes.</li></ul></article>
+    <article class="care-card"><div class="eyebrow">Depois da sessão</div><h3>Cuide da cicatrização</h3><ul><li>Siga exatamente as instruções de limpeza e proteção recebidas.</li><li>Não coce, não arranque casquinhas e evite atrito na região.</li><li>Evite piscina, mar e exposição solar durante a cicatrização.</li><li>Em caso de reação intensa ou sinais de infecção, procure orientação de um profissional de saúde.</li></ul></article>
+  </div>
+</div></section>
+<section class="section contact" id="contato"><div class="wrap contact-grid">
+  <div><div class="eyebrow">Vamos criar algo único?</div><h2>Sua próxima<br><span>tatuagem</span><br>começa aqui.</h2><p class="contact-copy">Conte um pouco sobre sua ideia. Envie referências, tamanho aproximado e a região do corpo. Vamos conversar sobre seu projeto.</p>
+    <div class="socials"><a class="social" id="instagramLink" href="#" target="_blank" rel="noopener">Instagram ↗</a><a class="social" id="tiktokLink" href="#" target="_blank" rel="noopener">TikTok ↗</a></div>
+  </div>
+  <div><form id="quoteForm">
+    <div class="field"><label for="name">Seu nome</label><input id="name" name="name" placeholder="Como podemos te chamar?" required></div>
+    <div class="field"><label for="style">Estilo / referência</label><input id="style" name="style" placeholder="Ex.: blackwork, realismo, fineline..."></div>
+    <div class="field"><label for="place">Local do corpo e tamanho</label><input id="place" name="place" placeholder="Ex.: antebraço, aproximadamente 15 cm"></div>
+    <div class="field"><label for="details">Conte sobre sua ideia</label><textarea id="details" name="details" placeholder="Descreva sua ideia e referências..."></textarea></div>
+    <button class="btn" type="submit">Enviar pelo WhatsApp ↗</button>
+    <p class="form-note">O formulário abre uma conversa no WhatsApp com as informações preenchidas. Nenhum dado é armazenado neste site.</p>
+  </form></div>
+</div></section>
+</main>
+<footer><div class="wrap footer-row"><div class="footer-brand">MESSANO TATTOO</div><div>Arte na pele. Identidade para a vida.</div><div>© <span id="year"></span> Messano Tattoo</div></div></footer>
+<a class="wa-float" id="waFloat" href="#contato" aria-label="Fale pelo WhatsApp" title="Fale pelo WhatsApp">✆</a>
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada"><button id="closeLightbox" aria-label="Fechar">×</button><img id="lightboxImage" alt="Trabalho de tatuagem ampliado"></div>
+<script>
+  // PERSONALIZE AQUI: informe o número com DDI + DDD, somente números, e os @ das redes.
+  const CONTACT = {
+    whatsapp: "", // Exemplo: 5511999999999
+    instagram: "", // Exemplo: messanotattoo
+    tiktok: "" // Exemplo: messanotattoo
+  };
+  const waUrl = (message) => CONTACT.whatsapp ? "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent(message) : "";
+  const waFloat = document.getElementById("waFloat");
+  waFloat.addEventListener("click", (event) => {
+    if (!CONTACT.whatsapp) { event.preventDefault(); document.getElementById("contato").scrollIntoView({behavior:"smooth"}); }
+    else { event.preventDefault(); window.open(waUrl("Olá! Gostaria de conversar sobre uma tatuagem."), "_blank", "noopener"); }
+  });
+  if (CONTACT.instagram) { const a=document.getElementById("instagramLink"); a.href="https://instagram.com/"+CONTACT.instagram.replace(/^@/,""); }
+  else document.getElementById("instagramLink").addEventListener("click",e=>{e.preventDefault();alert("Adicione seu usuário do Instagram na configuração CONTACT no final do arquivo index.html.");});
+  if (CONTACT.tiktok) { const a=document.getElementById("tiktokLink"); a.href="https://tiktok.com/@"+CONTACT.tiktok.replace(/^@/,""); }
+  else document.getElementById("tiktokLink").addEventListener("click",e=>{e.preventDefault();alert("Adicione seu usuário do TikTok na configuração CONTACT no final do arquivo index.html.");});
+  document.getElementById("quoteForm").addEventListener("submit", (e) => {
+    e.preventDefault();
+    if (!CONTACT.whatsapp) { alert("Configure o número do WhatsApp no objeto CONTACT, no final do arquivo index.html."); return; }
+    const d = new FormData(e.currentTarget);
+    const msg = ["Olá, Messano Tattoo! Gostaria de solicitar um orçamento.","Nome: "+d.get("name"),"Estilo/referência: "+(d.get("style")||"Não informado"),"Local e tamanho: "+(d.get("place")||"Não informado"),"Minha ideia: "+(d.get("details")||"Não informado")].join("\n");
+    window.open(waUrl(msg), "_blank", "noopener");
+  });
+  const menu=document.getElementById("menuToggle"), nav=document.getElementById("navLinks");
+  menu.addEventListener("click",()=>{const open=nav.classList.toggle("open");menu.setAttribute("aria-expanded",String(open));menu.textContent=open?"×":"☰";});
+  nav.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");menu.setAttribute("aria-expanded","false");menu.textContent="☰";}));
+  const lightbox=document.getElementById("lightbox"), lightboxImage=document.getElementById("lightboxImage");
+  document.querySelectorAll(".work").forEach(item=>item.addEventListener("click",()=>{lightboxImage.src=item.dataset.image;lightbox.classList.add("open");document.getElementById("closeLightbox").focus();}));
+  const close=()=>{lightbox.classList.remove("open");lightboxImage.src="";};
+  document.getElementById("closeLightbox").addEventListener("click",close);
+  lightbox.addEventListener("click",e=>{if(e.target===lightbox)close();});
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")close();});
+  document.getElementById("year").textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
