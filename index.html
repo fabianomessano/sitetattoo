@@ -277,30 +277,30 @@
 }
 
 
-/* PROCESSO COM IMAGEM DE FUNDO — CONTINUIDADE VISUAL DO HERO */
+/* PROCESSO — FOTO DE FUNDO VISÍVEL */
 #processo{
   position:relative;
   isolation:isolate;
-  background:
-    linear-gradient(90deg,rgba(16,17,14,.97) 0%,rgba(16,17,14,.88) 43%,rgba(16,17,14,.74) 100%),
-    linear-gradient(0deg,rgba(16,17,14,.92) 0%,rgba(16,17,14,.48) 55%,rgba(16,17,14,.82) 100%),
-    url("images/202104072159.jpg") center 42% / cover no-repeat;
+  background-color:#10110e;
+  background-image:
+    linear-gradient(90deg,rgba(16,17,14,.72) 0%,rgba(16,17,14,.48) 52%,rgba(16,17,14,.32) 100%),
+    linear-gradient(0deg,rgba(16,17,14,.72) 0%,rgba(16,17,14,.22) 50%,rgba(16,17,14,.48) 100%),
+    url("images/202104072159.jpg");
+  background-position:center,center,center 38%;
+  background-size:cover,cover,cover;
+  background-repeat:no-repeat;
 }
-#processo .tag,
-#processo .process-head h2,
-#processo .process-head p,
-#processo .step,
-#processo .steps{position:relative}
-#processo .step{border-color:rgba(238,238,222,.25)}
+#processo .step{border-color:rgba(238,238,222,.32)}
 @media(max-width:650px){
   #processo{
-    background:
-      linear-gradient(90deg,rgba(16,17,14,.94),rgba(16,17,14,.84)),
-      linear-gradient(0deg,rgba(16,17,14,.96),rgba(16,17,14,.55)),
-      url("images/202104072159.jpg") center / cover no-repeat;
+    background-image:
+      linear-gradient(90deg,rgba(16,17,14,.72),rgba(16,17,14,.52)),
+      linear-gradient(0deg,rgba(16,17,14,.76),rgba(16,17,14,.3)),
+      url("images/202104072159.jpg");
+    background-position:center,center,center;
+    background-size:cover,cover,cover;
   }
 }
-
 </style>
 </head>
 <body>
