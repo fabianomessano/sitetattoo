@@ -79,7 +79,39 @@
  .visual-caption{position:relative;right:auto;bottom:auto;left:auto;width:100%;padding:11px 0 0;font-size:8px;text-shadow:none}
 }
 
-</style>
+
+/* SEÇÃO 01 — REALISMO PRETO E CINZA */
+.intro{padding-top:130px;padding-bottom:145px;grid-template-columns:.42fr 1.58fr;gap:6vw}
+.intro-side{min-height:0;align-self:stretch}
+.intro-number{font-size:clamp(76px,9vw,128px)}
+.intro-main .intro-kicker{font:9px var(--mono);letter-spacing:.2em;color:var(--acid);margin:0 0 22px}
+.intro-main h2{font:clamp(64px,9vw,122px)/.88 var(--display);letter-spacing:-.095em;text-transform:uppercase;margin:0;max-width:none}
+.intro-main h2 em{display:inline-block;font:italic 500 .78em/.98 var(--serif);letter-spacing:-.065em;text-transform:none;color:var(--acid)}
+.intro-lead{max-width:660px;margin:28px 0 62px;color:#d0d0c5;font-size:clamp(14px,1.35vw,17px);line-height:1.85}
+.intro-cards{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.intro-card{min-height:245px;padding:25px 28px 30px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);position:relative;transition:background .25s}
+.intro-card:hover{background:#ffffff05}
+.intro-card-no{font:9px var(--mono);letter-spacing:.15em;color:var(--acid)}
+.intro-card h3{font:clamp(21px,2.2vw,29px)/1.12 var(--sans);font-weight:700;letter-spacing:-.055em;margin:34px 0 14px;max-width:340px}
+.intro-card p{font-size:11px;line-height:1.9;color:var(--soft);max-width:430px;margin:0}
+@media(max-width:900px){
+ .intro{padding:110px 7vw 120px 9vw;grid-template-columns:.3fr 1.7fr;gap:5vw}
+ .intro-card{padding:23px 20px 27px;min-height:260px}
+ .intro-card h3{font-size:23px}
+}
+@media(max-width:650px){
+ .intro{padding:88px 20px 92px 54px;display:block}
+ .intro-side{margin-bottom:36px}
+ .intro-number{font-size:52px}
+ .intro-main .intro-kicker{font-size:8px;margin-bottom:17px}
+ .intro-main h2{font-size:clamp(55px,14vw,78px)}
+ .intro-lead{font-size:12px;margin:22px 0 38px;line-height:1.85}
+ .intro-cards{grid-template-columns:1fr}
+ .intro-card{min-height:0;padding:23px 19px 26px}
+ .intro-card h3{font-size:23px;margin:23px 0 11px}
+ .intro-card p{font-size:11px}
+}
+\n</style>
 </head>
 <body>
 <div class="grain"></div>
@@ -101,7 +133,39 @@
   </div>
 </section>
 <div class="marquee"><div class="marquee-track"><span>Desenho com intenção</span><b>✳</b><span>Realismo preto e cinza</span><b>✳</b><span>Arte feita para você</span><b>✳</b><span>Desenho com intenção</span><b>✳</b><span>Realismo preto e cinza</span><b>✳</b><span>Arte feita para você</span><b>✳</b></div></div>
-<section class="intro" id="visao"><div class="intro-side"><span class="tag">01 / A abordagem</span><span class="intro-number">M—01</span></div><div class="intro-main"><h2>Uma tatuagem começa muito antes da agulha. Começa com uma ideia que merece ganhar <em>forma e significado.</em></h2><div class="intro-bottom"><p><strong>O seu projeto, em primeiro lugar.</strong> Cada conversa ajuda a entender referências, expectativas, tamanho e região do corpo antes de definir o desenho.</p><p><strong>Detalhe, contraste e composição.</strong> O objetivo é criar uma peça equilibrada, pensada para acompanhar o corpo e fazer sentido para quem a escolheu.</p></div></div></section>
+<section class="intro" id="visao">
+  <div class="intro-side">
+    <span class="tag">01 / A abordagem</span>
+    <span class="intro-number">M—01</span>
+  </div>
+  <div class="intro-main">
+    <div class="intro-kicker">O ESTILO / MESSANO TATTOO</div>
+    <h2>Realismo<br><em>preto e cinza.</em></h2>
+    <p class="intro-lead">Imagens construídas com luz, sombra e profundidade — para transformar uma referência em uma arte que ganha presença na pele.</p>
+    <div class="intro-cards">
+      <article class="intro-card">
+        <span class="intro-card-no">01 — O ESTILO</span>
+        <h3>Detalhes que dão vida à imagem.</h3>
+        <p>O realismo preto e cinza explora diferentes intensidades de preto, tons de cinza e pontos de luz para criar volume, textura e profundidade. O resultado é uma composição que se aproxima da riqueza visual de uma imagem fotográfica.</p>
+      </article>
+      <article class="intro-card">
+        <span class="intro-card-no">02 — A TÉCNICA</span>
+        <h3>Luz, sombra e precisão.</h3>
+        <p>O trabalho é construído por meio de camadas de sombreamento, transições suaves e contrastes bem definidos. Cada área é pensada para preservar a leitura da imagem e valorizar os detalhes que fazem diferença no resultado.</p>
+      </article>
+      <article class="intro-card">
+        <span class="intro-card-no">03 — AS POSSIBILIDADES</span>
+        <h3>Uma ideia, muitas formas de expressão.</h3>
+        <p>Retratos, animais, personagens, paisagens e elementos da natureza podem ganhar interpretações marcantes nesse estilo. O desenho, as dimensões e a região do corpo são considerados em conjunto para encontrar a melhor composição.</p>
+      </article>
+      <article class="intro-card">
+        <span class="intro-card-no">04 — DO CONCEITO À PELE</span>
+        <h3>Seu projeto começa na conversa.</h3>
+        <p>Primeiro, entendemos sua ideia e analisamos as referências. Depois, avaliamos posicionamento, proporções e composição para desenvolver um projeto pensado para você — com atenção ao que deseja expressar e à forma como a tatuagem se integra ao corpo.</p>
+      </article>
+    </div>
+  </div>
+</section>
 <section class="gallery" id="trabalhos"><div class="gallery-head"><div><span class="tag">02 / Portfólio</span><h2 class="gallery-title">TRABALHOS<br><em>selecionados.</em></h2></div><div><p class="gallery-note">Veja de perto os trabalhos realizados. Cada imagem apresenta uma peça e uma composição diferentes.</p><div class="gallery-controls"><button id="back" aria-label="Trabalhos anteriores">←</button><button id="forward" aria-label="Próximos trabalhos">→</button></div></div></div><div class="strip" id="strip" aria-label="Carrossel de trabalhos" tabindex="0"></div><div class="strip-status"><span id="stripPosition">01 <i>/ 20</i></span><div class="strip-progress" aria-hidden="true"><span id="stripProgress"></span></div><span class="strip-hint">ARRASTE PARA EXPLORAR ↔</span></div></section>
 <section class="process" id="processo"><div class="process-head"><div><span class="tag">03 / Do primeiro contato à pele</span><h2>IDEIA.<br><em>Projeto.</em><br>TATUAGEM.</h2></div><p>Um processo claro para transformar sua referência em um projeto pensado para você.</p></div><div class="steps"><article class="step"><span class="step-no">01 — CONVERSA</span><h3>Conte o que imaginou.</h3><p>Envie sua ideia, referências, local do corpo e tamanho aproximado para iniciar o orçamento.</p></article><article class="step"><span class="step-no">02 — DESENVOLVIMENTO</span><h3>Definimos o projeto.</h3><p>Alinhamos composição, dimensões e os detalhes necessários para chegar ao desenho certo.</p></article><article class="step"><span class="step-no">03 — SESSÃO</span><h3>A arte ganha vida.</h3><p>Com o projeto definido e o horário reservado, é hora de transformar a ideia em tatuagem.</p></article></div></section>
 <section class="statement-band"><h2>Não é sobre seguir<br>um padrão. É sobre<br><em>marcar o que importa.</em></h2><p>Seu corpo, sua história e uma arte desenvolvida para fazer parte dela.</p></section>
