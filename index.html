@@ -80,6 +80,27 @@
 }
 
 
+
+/* REFINO DA SEÇÃO DE REALISMO — SEM MOLDURAS */
+.intro{grid-template-columns:.32fr 1.68fr;gap:6vw}
+.intro-side{min-height:0;justify-content:flex-start;padding-top:8px}
+.intro-number{display:none}
+.intro-cards{border:0;display:grid;grid-template-columns:1fr 1fr;column-gap:5vw;row-gap:52px}
+.intro-card{min-height:0;padding:0;border:0;background:transparent;transition:transform .25s}
+.intro-card:hover{background:transparent;transform:translateY(-3px)}
+.intro-card-no{display:block;font:9px var(--mono);letter-spacing:.16em;color:var(--acid)}
+.intro-card h3{margin:22px 0 13px;max-width:370px}
+.intro-card p{max-width:440px}
+@media(max-width:900px){
+ .intro-cards{column-gap:4vw;row-gap:42px}
+}
+@media(max-width:650px){
+ .intro-side{margin-bottom:32px;padding:0}
+ .intro-cards{grid-template-columns:1fr;row-gap:34px}
+ .intro-card{padding:0}
+ .intro-card h3{margin:17px 0 10px}
+}
+
 /* SEÇÃO 01 — REALISMO PRETO E CINZA */
 .intro{padding-top:130px;padding-bottom:145px;grid-template-columns:.42fr 1.58fr;gap:6vw}
 .intro-side{min-height:0;align-self:stretch}
@@ -136,32 +157,31 @@
 <section class="intro" id="visao">
   <div class="intro-side">
     <span class="tag">01 / A abordagem</span>
-    <span class="intro-number">M—01</span>
   </div>
   <div class="intro-main">
-    <div class="intro-kicker">O ESTILO / MESSANO TATTOO</div>
+    <div class="intro-kicker">ESPECIALIDADE / MESSANO TATTOO</div>
     <h2>Realismo<br><em>preto e cinza.</em></h2>
-    <p class="intro-lead">Imagens construídas com luz, sombra e profundidade — para transformar uma referência em uma arte que ganha presença na pele.</p>
+    <p class="intro-lead">Uma composição construída nos contrastes. Tons, texturas e pontos de luz se encontram para dar profundidade às imagens e transformar referências em tatuagens com identidade.</p>
     <div class="intro-cards">
       <article class="intro-card">
-        <span class="intro-card-no">01 — O ESTILO</span>
-        <h3>Detalhes que dão vida à imagem.</h3>
-        <p>O realismo preto e cinza explora diferentes intensidades de preto, tons de cinza e pontos de luz para criar volume, textura e profundidade. O resultado é uma composição que se aproxima da riqueza visual de uma imagem fotográfica.</p>
+        <span class="intro-card-no">01 / LINGUAGEM</span>
+        <h3>Quando a imagem ganha profundidade.</h3>
+        <p>O realismo trabalha a riqueza dos tons escuros e claros para criar volume e aproximar a arte da aparência de uma fotografia. Cada detalhe contribui para dar expressão, presença e equilíbrio ao conjunto.</p>
       </article>
       <article class="intro-card">
-        <span class="intro-card-no">02 — A TÉCNICA</span>
-        <h3>Luz, sombra e precisão.</h3>
-        <p>O trabalho é construído por meio de camadas de sombreamento, transições suaves e contrastes bem definidos. Cada área é pensada para preservar a leitura da imagem e valorizar os detalhes que fazem diferença no resultado.</p>
+        <span class="intro-card-no">02 / CONSTRUÇÃO</span>
+        <h3>O equilíbrio entre luz e sombra.</h3>
+        <p>Degradês, contrastes e texturas são desenvolvidos com cuidado para que os elementos se conectem. A distribuição das áreas de sombra e luz ajuda a definir a leitura da imagem e destacar o que realmente importa.</p>
       </article>
       <article class="intro-card">
-        <span class="intro-card-no">03 — AS POSSIBILIDADES</span>
-        <h3>Uma ideia, muitas formas de expressão.</h3>
-        <p>Retratos, animais, personagens, paisagens e elementos da natureza podem ganhar interpretações marcantes nesse estilo. O desenho, as dimensões e a região do corpo são considerados em conjunto para encontrar a melhor composição.</p>
+        <span class="intro-card-no">03 / INSPIRAÇÃO</span>
+        <h3>Referências que se tornam arte.</h3>
+        <p>Um rosto, um animal, uma paisagem ou uma imagem cheia de significado: diferentes temas podem ser explorados no preto e cinza. A escolha do desenho e das dimensões considera o espaço do corpo e o resultado que se pretende alcançar.</p>
       </article>
       <article class="intro-card">
-        <span class="intro-card-no">04 — DO CONCEITO À PELE</span>
-        <h3>Seu projeto começa na conversa.</h3>
-        <p>Primeiro, entendemos sua ideia e analisamos as referências. Depois, avaliamos posicionamento, proporções e composição para desenvolver um projeto pensado para você — com atenção ao que deseja expressar e à forma como a tatuagem se integra ao corpo.</p>
+        <span class="intro-card-no">04 / PERSONALIZAÇÃO</span>
+        <h3>Uma criação pensada em conjunto.</h3>
+        <p>O ponto de partida é entender o que você deseja tatuar. A partir das suas referências, conversamos sobre possibilidades, posicionamento e proporções para desenvolver uma composição exclusiva, adequada à sua ideia e à região escolhida.</p>
       </article>
     </div>
   </div>
