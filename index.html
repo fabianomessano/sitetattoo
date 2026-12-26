@@ -208,16 +208,15 @@
 }
 .gallery-heading .tag{display:block;margin-bottom:25px}
 .gallery-title{
-  display:flex;
-  flex-wrap:wrap;
-  align-items:baseline;
-  column-gap:.02em;
-  font:clamp(68px,10.8vw,150px)/.78 var(--display);
+  display:block;
+  font:clamp(68px,10.8vw,150px)/.9 var(--display);
   letter-spacing:-.105em;
+  white-space:nowrap;
   margin:0;
 }
+.gallery-title-accent{color:var(--acid)}
 .gallery-title em{
-  flex-basis:100%;
+  display:block;
   margin:20px 0 0 12%;
   color:var(--fg);
   font:italic 500 clamp(30px,4.5vw,62px)/1 var(--serif);
@@ -266,7 +265,7 @@
  .gallery{padding:78px 18px 28px 54px}
  .gallery-intro{display:block;padding-bottom:34px}
  .gallery-heading .tag{margin-bottom:22px}
- .gallery-title{font-size:clamp(65px,16vw,96px)}
+ .gallery-title{font-size:clamp(55px,13.5vw,82px);letter-spacing:-.11em}
  .gallery-title em{font-size:clamp(30px,8vw,43px);margin:16px 0 0 9%}
  .gallery-description{margin:27px 0 0;max-width:390px}
  .gallery-count{margin-bottom:12px}
