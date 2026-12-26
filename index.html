@@ -132,7 +132,34 @@
  .intro-card h3{font-size:23px;margin:23px 0 11px}
  .intro-card p{font-size:11px}
 }
-\n</style>
+\n
+/* SEÇÃO DE ESPECIALIDADE — CONTEÚDO EM TODA A LARGURA, SEM CONTORNOS */
+.intro{display:block;padding:132px 9vw 145px 13vw}
+.intro-side{display:none}
+.intro-main{width:100%;max-width:none}
+.intro-main .intro-kicker{margin:0 0 24px}
+.intro-main h2{max-width:none}
+.intro-lead{max-width:900px;margin:30px 0 66px}
+.intro-cards{width:100%;grid-template-columns:1fr 1fr;column-gap:7vw;row-gap:54px;border:0}
+.intro-card{min-height:0;padding:0;border:0;background:transparent}
+.intro-card:hover{background:transparent}
+.intro-card h3{max-width:520px;margin:20px 0 14px}
+.intro-card p{max-width:620px;font-size:12px;line-height:1.95}
+@media(max-width:900px){
+ .intro{padding:110px 7vw 120px 9vw}
+ .intro-lead{margin-bottom:52px}
+ .intro-cards{column-gap:5vw;row-gap:44px}
+}
+@media(max-width:650px){
+ .intro{padding:88px 22px 92px 54px}
+ .intro-main .intro-kicker{font-size:8px;margin-bottom:18px}
+ .intro-main h2{font-size:clamp(55px,14vw,78px)}
+ .intro-lead{font-size:12px;margin:22px 0 40px}
+ .intro-cards{grid-template-columns:1fr;row-gap:34px}
+ .intro-card h3{margin:16px 0 10px}
+ .intro-card p{font-size:11px}
+}
+</style>
 </head>
 <body>
 <div class="grain"></div>
@@ -155,33 +182,30 @@
 </section>
 <div class="marquee"><div class="marquee-track"><span>Desenho com intenção</span><b>✳</b><span>Realismo preto e cinza</span><b>✳</b><span>Arte feita para você</span><b>✳</b><span>Desenho com intenção</span><b>✳</b><span>Realismo preto e cinza</span><b>✳</b><span>Arte feita para você</span><b>✳</b></div></div>
 <section class="intro" id="visao">
-  <div class="intro-side">
-    <span class="tag">01 / A abordagem</span>
-  </div>
   <div class="intro-main">
-    <div class="intro-kicker">ESPECIALIDADE / MESSANO TATTOO</div>
+    <div class="intro-kicker">01 / ESPECIALIDADE — MESSANO TATTOO</div>
     <h2>Realismo<br><em>preto e cinza.</em></h2>
-    <p class="intro-lead">Uma composição construída nos contrastes. Tons, texturas e pontos de luz se encontram para dar profundidade às imagens e transformar referências em tatuagens com identidade.</p>
+    <p class="intro-lead">Uma arte construída pela relação entre luz e sombra. O preto e cinza permite explorar profundidade, textura e expressão para transformar referências em imagens marcantes na pele.</p>
     <div class="intro-cards">
       <article class="intro-card">
-        <span class="intro-card-no">01 / LINGUAGEM</span>
-        <h3>Quando a imagem ganha profundidade.</h3>
-        <p>O realismo trabalha a riqueza dos tons escuros e claros para criar volume e aproximar a arte da aparência de uma fotografia. Cada detalhe contribui para dar expressão, presença e equilíbrio ao conjunto.</p>
+        <span class="intro-card-no">01 / O ESTILO</span>
+        <h3>Profundidade em cada detalhe.</h3>
+        <p>O realismo preto e cinza utiliza diferentes intensidades de pigmento para criar volume, contraste e textura. A combinação entre áreas claras e escuras dá dimensão à imagem e aproxima sua aparência da fotografia, sem perder a personalidade de uma tatuagem.</p>
       </article>
       <article class="intro-card">
-        <span class="intro-card-no">02 / CONSTRUÇÃO</span>
-        <h3>O equilíbrio entre luz e sombra.</h3>
-        <p>Degradês, contrastes e texturas são desenvolvidos com cuidado para que os elementos se conectem. A distribuição das áreas de sombra e luz ajuda a definir a leitura da imagem e destacar o que realmente importa.</p>
+        <span class="intro-card-no">02 / A TÉCNICA</span>
+        <h3>A precisão está nas transições.</h3>
+        <p>Sombras graduais, degradês delicados e pontos de luz são trabalhados em conjunto para construir a imagem. O cuidado com a distribuição dos tons ajuda a manter a definição, valorizar os elementos principais e criar uma composição visualmente equilibrada.</p>
       </article>
       <article class="intro-card">
-        <span class="intro-card-no">03 / INSPIRAÇÃO</span>
-        <h3>Referências que se tornam arte.</h3>
-        <p>Um rosto, um animal, uma paisagem ou uma imagem cheia de significado: diferentes temas podem ser explorados no preto e cinza. A escolha do desenho e das dimensões considera o espaço do corpo e o resultado que se pretende alcançar.</p>
+        <span class="intro-card-no">03 / AS POSSIBILIDADES</span>
+        <h3>Histórias que podem ser representadas.</h3>
+        <p>Retratos, animais, personagens, paisagens e referências pessoais encontram no preto e cinza diferentes possibilidades de interpretação. O tema, o tamanho e a região do corpo são avaliados para que os detalhes tenham espaço e a composição funcione em conjunto com a anatomia.</p>
       </article>
       <article class="intro-card">
-        <span class="intro-card-no">04 / PERSONALIZAÇÃO</span>
-        <h3>Uma criação pensada em conjunto.</h3>
-        <p>O ponto de partida é entender o que você deseja tatuar. A partir das suas referências, conversamos sobre possibilidades, posicionamento e proporções para desenvolver uma composição exclusiva, adequada à sua ideia e à região escolhida.</p>
+        <span class="intro-card-no">04 / O DESENVOLVIMENTO</span>
+        <h3>Do primeiro conceito ao desenho final.</h3>
+        <p>O processo começa entendendo sua ideia e as referências que você traz. A partir daí, são consideradas as proporções, o posicionamento e os elementos que farão parte da arte, dando forma a um projeto exclusivo e alinhado ao que você deseja carregar na pele.</p>
       </article>
     </div>
   </div>
