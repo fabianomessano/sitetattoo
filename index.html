@@ -192,6 +192,96 @@
   #visao .intro-card h3{max-width:340px;margin:14px 0 9px;font-size:23px}
   #visao .intro-card p{max-width:440px;font-size:11px}
 }
+
+/* PORTFÓLIO — GALERIA EDITORIAL */
+.gallery{
+  padding:clamp(88px,9vw,138px) 7vw 38px 11vw;
+  background:#191a16;
+  overflow:hidden;
+}
+.gallery-intro{
+  display:grid;
+  grid-template-columns:minmax(0,1.25fr) minmax(260px,.65fr);
+  gap:7vw;
+  align-items:end;
+  padding-bottom:clamp(42px,6vw,82px);
+}
+.gallery-heading .tag{display:block;margin-bottom:25px}
+.gallery-title{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:baseline;
+  column-gap:.02em;
+  font:clamp(68px,10.8vw,150px)/.78 var(--display);
+  letter-spacing:-.105em;
+  margin:0;
+}
+.gallery-title em{
+  flex-basis:100%;
+  margin:20px 0 0 12%;
+  color:var(--fg);
+  font:italic 500 clamp(30px,4.5vw,62px)/1 var(--serif);
+  letter-spacing:-.055em;
+  text-transform:none;
+}
+.gallery-description{max-width:350px;padding:0 0 5px}
+.gallery-count{display:block;margin-bottom:20px;color:var(--acid);font:10px var(--mono);letter-spacing:.15em}
+.gallery-count i{font-style:normal;color:#85867b}
+.gallery-description p{margin:0;color:#c1c2b7;font-size:12px;line-height:2}
+.gallery-instruction{display:block;margin-top:27px;color:#929388;font:8px var(--mono);letter-spacing:.12em;line-height:1.8}
+.gallery-instruction b{color:var(--acid);font-size:14px;margin-left:8px}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-auto-flow:dense;
+  gap:clamp(10px,1.4vw,20px);
+  overflow:visible;
+  padding:0;
+  cursor:default;
+}
+.gallery-grid .art{min-width:0;width:100%;flex:auto;display:flex;scroll-snap-align:unset}
+.gallery-grid .art:nth-child(7n + 1){grid-column:span 2;grid-row:span 2}
+.gallery-grid .art:nth-child(7n + 1) button{aspect-ratio:1/1.12}
+.gallery-grid .art:nth-child(7n + 4) button{aspect-ratio:4/5}
+.gallery-grid .art button{aspect-ratio:4/5;border:0;background:#25261f;position:relative}
+.gallery-grid .art button:after{content:"";position:absolute;inset:0;border:1px solid #ffffff14;pointer-events:none}
+.gallery-grid .art img{filter:grayscale(1) contrast(1.04);transition:transform .8s cubic-bezier(.2,.7,.2,1),filter .5s}
+.gallery-grid .art button:hover img{filter:grayscale(.15) contrast(1.06);transform:scale(1.045)}
+.gallery-grid .art-caption{padding:12px 1px 3px;min-height:37px;color:#bfc0b4;font-size:8px;letter-spacing:.13em}
+.gallery-grid .art-caption span:last-child{opacity:0;transform:translateX(-5px);transition:.25s}
+.gallery-grid .art:hover .art-caption span:last-child{opacity:1;transform:translateX(0)}
+.gallery-foot{
+  display:flex;justify-content:space-between;gap:18px;
+  padding:25px 0 0;margin-top:28px;border-top:1px solid #ffffff20;
+  color:#85867b;font:8px var(--mono);letter-spacing:.15em;
+}
+.gallery-foot i{font-style:normal;color:var(--acid)}
+@media(max-width:900px){
+ .gallery{padding-left:9vw;padding-right:6vw}
+ .gallery-intro{grid-template-columns:1fr .7fr;gap:35px}
+ .gallery-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .gallery-grid .art:nth-child(7n + 1){grid-column:span 2;grid-row:span 2}
+}
+@media(max-width:650px){
+ .gallery{padding:78px 18px 28px 54px}
+ .gallery-intro{display:block;padding-bottom:34px}
+ .gallery-heading .tag{margin-bottom:22px}
+ .gallery-title{font-size:clamp(65px,16vw,96px)}
+ .gallery-title em{font-size:clamp(30px,8vw,43px);margin:16px 0 0 9%}
+ .gallery-description{margin:27px 0 0;max-width:390px}
+ .gallery-count{margin-bottom:12px}
+ .gallery-description p{font-size:11px}
+ .gallery-instruction{margin-top:17px;font-size:7px}
+ .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .gallery-grid .art:nth-child(7n + 1){grid-column:span 2;grid-row:span 1}
+ .gallery-grid .art:nth-child(7n + 1) button{aspect-ratio:4/3}
+ .gallery-grid .art button{aspect-ratio:4/5}
+ .gallery-grid .art-caption{font-size:7px;letter-spacing:.08em;gap:4px}
+ .gallery-grid .art-caption span:last-child{opacity:1;transform:none;font-size:7px}
+ .gallery-foot{flex-wrap:wrap;font-size:7px;gap:10px}
+ .gallery-foot span:last-child{width:100%}
+}
+
 </style>
 </head>
 <body>
@@ -243,7 +333,21 @@
     </div>
   </div>
 </section>
-<section class="gallery" id="trabalhos"><div class="gallery-head"><div><span class="tag">02 / Portfólio</span><h2 class="gallery-title">TRABALH<span class="gallery-title-accent">OS</span></h2></div><div><p class="gallery-note">Veja de perto os trabalhos realizados. Cada imagem apresenta uma peça e uma composição diferentes.</p><div class="gallery-controls"><button id="back" aria-label="Trabalhos anteriores">←</button><button id="forward" aria-label="Próximos trabalhos">→</button></div></div></div><div class="strip" id="strip" aria-label="Carrossel de trabalhos" tabindex="0"></div><div class="strip-status"><span id="stripPosition">01 <i>/ 20</i></span><div class="strip-progress" aria-hidden="true"><span id="stripProgress"></span></div><span class="strip-hint">ARRASTE PARA EXPLORAR ↔</span></div></section>
+<section class="gallery" id="trabalhos">
+  <div class="gallery-intro">
+    <div class="gallery-heading">
+      <span class="tag">02 / Portfólio</span>
+      <h2 class="gallery-title">TRABALH<span class="gallery-title-accent">OS</span><em>que falam por si.</em></h2>
+    </div>
+    <div class="gallery-description">
+      <span class="gallery-count">01 — 20 <i> / GALERIA</i></span>
+      <p>Uma seleção de tatuagens em preto e cinza. Observe as texturas, os contrastes e a construção de cada composição.</p>
+      <span class="gallery-instruction">SELECIONE UMA IMAGEM PARA VER EM DETALHE <b>↘</b></span>
+    </div>
+  </div>
+  <div class="gallery-grid" id="strip" aria-label="Galeria de trabalhos"></div>
+  <div class="gallery-foot"><span>MESSANO TATTOO <i>®</i></span><span>REALISMO / PRETO E CINZA</span><span>FIM DA SELEÇÃO — 20 IMAGENS</span></div>
+</section>
 <section class="process" id="processo"><div class="process-head"><div><span class="tag">03 / Do primeiro contato à pele</span><h2>IDEIA.<br><em>Projeto.</em><br>TATUAGEM.</h2></div><p>Um processo claro para transformar sua referência em um projeto pensado para você.</p></div><div class="steps"><article class="step"><span class="step-no">01 — CONVERSA</span><h3>Conte o que imaginou.</h3><p>Envie sua ideia, referências, local do corpo e tamanho aproximado para iniciar o orçamento.</p></article><article class="step"><span class="step-no">02 — DESENVOLVIMENTO</span><h3>Definimos o projeto.</h3><p>Alinhamos composição, dimensões e os detalhes necessários para chegar ao desenho certo.</p></article><article class="step"><span class="step-no">03 — SESSÃO</span><h3>A arte ganha vida.</h3><p>Com o projeto definido e o horário reservado, é hora de transformar a ideia em tatuagem.</p></article></div></section>
 <section class="statement-band"><h2>Não é sobre seguir<br>um padrão. É sobre<br><em>marcar o que importa.</em></h2><p>Seu corpo, sua história e uma arte desenvolvida para fazer parte dela.</p></section>
 <section class="contact" id="contato"><div><span class="tag">04 / Orçamentos e agendamentos</span><h2>VAMOS<br><em>criar?</em></h2><p class="contact-copy">Tem uma ideia para tatuar? Conte o que você imaginou, indique a região do corpo e compartilhe referências. Vamos conversar sobre o seu projeto.</p><div class="socials"><a id="instagram" href="#" target="_blank" rel="noopener">Instagram ↗</a><a id="tiktok" href="#" target="_blank" rel="noopener">TikTok ↗</a></div></div><form class="form" id="form"><div class="field"><label for="name">Seu nome</label><input id="name" name="name" placeholder="Como podemos chamar você?" required></div><div class="field"><label for="idea">Sua ideia</label><textarea id="idea" name="idea" placeholder="Descreva a tatuagem que gostaria de fazer..."></textarea></div><div class="field"><label for="placement">Região e tamanho aproximado</label><input id="placement" name="placement" placeholder="Ex.: antebraço, cerca de 18 cm"></div><button class="send" type="submit"><span>Enviar solicitação</span><span>↗</span></button><p class="form-note" id="formNote">O formulário será conectado ao WhatsApp quando o número de contato for configurado.</p></form></section>
@@ -253,19 +357,14 @@
 <script>
 const CONTACT={whatsapp:"",instagram:"",tiktok:""};
 const files=["202104072159.jpg","202104072186.jpg","202104072188.jpg","202104072199.jpg","202104072218.jpg","202104072234.jpg","202104072237.jpg","202104072238.jpg","202104072254.jpg","202104072255.jpg","202209220543T.jpg","202209220611T.jpg","202209220701T.jpg","202209220815T.jpg","202209220861T.jpg","202209220874T.jpg","202209220893T.jpg","202209220905T.jpg","202209220928T.jpg","202209220959T.jpg"];
-const strip=document.getElementById("strip"),stripItems=[],stripPosition=document.getElementById("stripPosition"),stripProgress=document.getElementById("stripProgress");
-files.forEach((file,i)=>{const el=document.createElement("article");el.className="art";el.innerHTML='<button type="button" aria-label="Ampliar trabalho '+(i+1)+'"><img loading="lazy" draggable="false" src="images/'+file+'" alt="Trabalho Messano Tattoo '+(i+1)+'"></button><div class="art-caption"><span>Trabalho / MSSN—'+String(i+1).padStart(2,"0")+'</span><span>Ampliar imagem ↗</span></div>';el.querySelector("button").addEventListener("click",()=>{if(!wasDragged)open(i)});strip.appendChild(el);stripItems.push(el)});
-function nearestItem(){const left=strip.getBoundingClientRect().left;let best=0,dist=Infinity;stripItems.forEach((item,i)=>{const d=Math.abs(item.getBoundingClientRect().left-left);if(d<dist){dist=d;best=i}});return best}
-function updateStrip(){const i=nearestItem(),max=strip.scrollWidth-strip.clientWidth;stripPosition.innerHTML=String(i+1).padStart(2,"0")+' <i>/ '+String(files.length).padStart(2,"0")+'</i>';stripProgress.style.width=(max>0?Math.max(5,(strip.scrollLeft/max)*100):100)+'%';document.getElementById("back").disabled=strip.scrollLeft<=3;document.getElementById("forward").disabled=strip.scrollLeft>=max-3}
-function goToItem(i){const target=Math.max(0,Math.min(files.length-1,i));strip.scrollTo({left:stripItems[target].offsetLeft-stripItems[0].offsetLeft,behavior:"smooth"})}
-document.getElementById("back").onclick=()=>goToItem(Math.max(0,nearestItem()-1));document.getElementById("forward").onclick=()=>goToItem(Math.min(files.length-1,nearestItem()+1));
-strip.addEventListener("scroll",updateStrip,{passive:true});window.addEventListener("resize",updateStrip);updateStrip();
-let isDragging=false,dragStart=0,scrollStart=0,wasDragged=false;
-strip.addEventListener("pointerdown",e=>{if(e.pointerType==="mouse"&&e.button!==0)return;isDragging=true;wasDragged=false;dragStart=e.clientX;scrollStart=strip.scrollLeft;if(e.pointerType==="mouse")strip.classList.add("is-dragging")});
-strip.addEventListener("pointermove",e=>{if(!isDragging)return;const delta=e.clientX-dragStart;if(Math.abs(delta)>5)wasDragged=true;if(wasDragged)strip.scrollLeft=scrollStart-delta});
-function stopDrag(){if(!isDragging)return;isDragging=false;strip.classList.remove("is-dragging");if(wasDragged)setTimeout(()=>{wasDragged=false},80)}
-strip.addEventListener("pointerup",stopDrag);strip.addEventListener("pointercancel",stopDrag);strip.addEventListener("lostpointercapture",stopDrag);
-strip.addEventListener("keydown",e=>{if(e.key==="ArrowRight"){e.preventDefault();goToItem(Math.min(files.length-1,nearestItem()+1))}if(e.key==="ArrowLeft"){e.preventDefault();goToItem(Math.max(0,nearestItem()-1))}});
+const strip=document.getElementById("strip");
+files.forEach((file,i)=>{
+  const el=document.createElement("article");
+  el.className="art";
+  el.innerHTML='<button type="button" aria-label="Ampliar trabalho '+(i+1)+'"><img loading="lazy" draggable="false" src="images/'+file+'" alt="Trabalho Messano Tattoo '+(i+1)+'"></button><div class="art-caption"><span>MESSANO / '+String(i+1).padStart(2,"0")+'</span><span>VER DETALHES ↗</span></div>';
+  el.querySelector("button").addEventListener("click",()=>open(i));
+  strip.appendChild(el);
+});
 const viewer=document.getElementById("viewer"),viewerImg=document.getElementById("viewerImg"),count=document.getElementById("count");let index=0;
 function render(){viewerImg.src="images/"+files[index];count.textContent=String(index+1).padStart(2,"0")+" / "+String(files.length).padStart(2,"0")}
 function open(i){index=i;render();viewer.classList.add("open");document.body.style.overflow="hidden"}
