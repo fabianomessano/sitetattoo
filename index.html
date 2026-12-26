@@ -62,6 +62,23 @@
  .visual-caption{right:18px;bottom:20px;left:auto;font-size:7px}
 }
 
+
+/* Ajuste responsivo: preservar a imagem inteira em telas menores */
+@media(max-width:900px) and (min-width:651px){
+ .hero-photo img{object-fit:contain;object-position:center;background:#10110e}
+ .photo-index{display:none}
+}
+@media(max-width:650px){
+ .hero{min-height:0;padding:100px 20px 48px 54px;display:flex;flex-direction:column;justify-content:flex-start;align-items:stretch;gap:0}
+ .hero-copy{position:relative;width:100%;padding:25px 0 0}
+ .hero-visual{position:relative;inset:auto;width:100%;height:auto;margin:30px 0 0;opacity:1}
+ .hero-photo{height:auto;min-height:0;max-height:none;background:transparent;overflow:visible}
+ .hero-photo:before,.hero-photo:after{display:none}
+ .hero-photo img{display:block;width:100%;height:auto;max-height:72svh;object-fit:contain;object-position:center;filter:grayscale(1) contrast(1.08)}
+ .photo-index{display:none}
+ .visual-caption{position:relative;right:auto;bottom:auto;left:auto;width:100%;padding:11px 0 0;font-size:8px;text-shadow:none}
+}
+
 </style>
 </head>
 <body>
@@ -80,7 +97,6 @@
   </div>
   <div class="hero-visual">
     <div class="hero-photo"><img src="images/202104072159.jpg" alt="Trabalho de tatuagem em preto e cinza" fetchpriority="high"></div>
-    <span class="photo-index">ESTUDO / 001</span>
     <div class="visual-caption"><span>Realismo em preto e cinza</span><span>MESSANO TATTOO</span></div>
   </div>
 </section>
