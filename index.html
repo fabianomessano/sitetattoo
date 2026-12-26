@@ -83,8 +83,7 @@
 
 
 /* DESTAQUE NAS LETRAS OS DO TÍTULO DA GALERIA */
-.gallery-title .gallery-title-accent{color:var(--acid)}
-/* SEÇÃO DE ESPECIALIDADE — COMPOSIÇÃO EDITORIAL */
+.gallery-title /* SEÇÃO DE ESPECIALIDADE — COMPOSIÇÃO EDITORIAL */
 #visao.intro{
   display:block;
   position:relative;
@@ -200,10 +199,7 @@
   overflow:hidden;
 }
 .gallery-intro{
-  display:grid;
-  grid-template-columns:minmax(0,1.25fr) minmax(260px,.65fr);
-  gap:7vw;
-  align-items:end;
+  display:block;
   padding-bottom:clamp(42px,6vw,82px);
 }
 .gallery-heading .tag{display:block;margin-bottom:25px}
@@ -218,7 +214,7 @@
 .gallery-title em{
   display:block;
   margin:20px 0 0 12%;
-  color:var(--fg);
+  color:var(--acid);
   font:italic 500 clamp(30px,4.5vw,62px)/1 var(--serif);
   letter-spacing:-.055em;
   text-transform:none;
