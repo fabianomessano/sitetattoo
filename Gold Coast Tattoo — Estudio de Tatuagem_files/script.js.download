@@ -104,8 +104,8 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   });
 
-  lightboxClose.addEventListener('click', closeLightbox);
-  lightbox.addEventListener('click', (e) => {
+  if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
+  if (lightbox) lightbox.addEventListener('click', (e) => {
     if (e.target === lightbox) closeLightbox();
   });
 
@@ -172,6 +172,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const data = artistData[artistKey];
     if (!data) return;
 
+    if (!portfolioModal || !portfolioGrid || !portfolioArtistName || !portfolioArtistStyle) return;
     portfolioArtistName.textContent = data.name;
     portfolioArtistStyle.textContent = data.style;
 
@@ -189,24 +190,27 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     portfolioModal.classList.add('active');
+    portfolioModal.setAttribute('aria-hidden', 'false');
     document.body.style.overflow = 'hidden';
   };
 
   const closePortfolio = () => {
     portfolioModal.classList.remove('active');
+    portfolioModal.setAttribute('aria-hidden', 'true');
     document.body.style.overflow = '';
   };
 
-  document.querySelectorAll('.artist__view-btn').forEach(btn => {
-    btn.addEventListener('click', (e) => {
-      e.stopPropagation();
-      const artistKey = btn.getAttribute('data-artist');
-      openPortfolio(artistKey);
-    });
-  });
+  // Delegação de eventos: garante o clique mesmo se os cards forem atualizados.
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.artist__view-btn');
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    openPortfolio(btn.getAttribute('data-artist'));
+  }, true);
 
-  portfolioClose.addEventListener('click', closePortfolio);
-  portfolioModal.addEventListener('click', (e) => {
+  if (portfolioClose) portfolioClose.addEventListener('click', closePortfolio);
+  if (portfolioModal) portfolioModal.addEventListener('click', (e) => {
     if (e.target === portfolioModal) closePortfolio();
   });
 
