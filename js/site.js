@@ -7,42 +7,12 @@ document.addEventListener('DOMContentLoaded', () => {
   const isMobile = window.matchMedia('(max-width: 768px)').matches;
   const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-  // ══════════════════════════════════════════
-  // 0. PRELOADER & VIMEO API
-  // ══════════════════════════════════════════
+  // Preloader local: não depende de player ou serviço externo.
   const preloader = document.getElementById('preloader');
-
   if (preloader) {
-    if (typeof Vimeo !== 'undefined') {
-      const activeHeroIframe = isMobile
-        ? document.querySelector('.hero__video--mobile')
-        : document.querySelector('.hero__video--desktop');
-
-      if (activeHeroIframe) {
-        const player = new Vimeo.Player(activeHeroIframe);
-        let preloaderRemoved = false;
-
-        const hidePreloader = () => {
-          if (!preloaderRemoved) {
-            preloader.classList.add('hidden');
-            preloaderRemoved = true;
-          }
-        };
-
-        // Listen for the exact moment the video begins rendering frames
-        player.on('play', hidePreloader);
-
-        // Fallback: forcefully remove preloader if Vimeo stalls
-        setTimeout(hidePreloader, 8000);
-      } else {
-        preloader.classList.add('hidden');
-      }
-    } else {
-      // Fallback if Vimeo SDK fails to load
-      window.addEventListener('load', () => {
-        setTimeout(() => preloader.classList.add('hidden'), 500);
-      });
-    }
+    window.addEventListener('load', () => {
+      window.setTimeout(() => preloader.classList.add('hidden'), 350);
+    }, { once: true });
   }
 
   // ── Intersection Observer — Reveal on Scroll ──
