@@ -1,96 +1,118 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
+
+<html lang="pt-BR"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Messano Tattoo — tatuagem autoral com foco em realismo preto e cinza.">
-  <title>Messano Tattoo — Tatuagem</title>
-  <link rel="stylesheet" href="./style.css">
+  <meta name="description" content="Messano Tattoo — tatuagem autoral, realismo e projetos personalizados.">
+  <meta name="keywords" content="Messano Tattoo, tatuagem, realismo, preto e cinza, tatuagem autoral">
+  <title>Messano Tattoo — Arte na Pele</title>
+  <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com/">
-  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./Gold%20Coast%20Tattoo%20%E2%80%94%20Estudio%20de%20Tatuagem_files/lenis.css">
-  <script src="./Gold%20Coast%20Tattoo%20%E2%80%94%20Estudio%20de%20Tatuagem_files/lenis.min.js.download" defer></script>
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin="">
+  <link href="./Gold Coast Tattoo — Estudio de Tatuagem_files/css2" rel="stylesheet">
+  <link rel="stylesheet" href="./Gold Coast Tattoo — Estudio de Tatuagem_files/lenis.css">
+  <script src="./Gold Coast Tattoo — Estudio de Tatuagem_files/lenis.min.js.download" defer=""></script>
 </head>
+
 <body>
-  <!-- PRELOADER — mesma estrutura da referência -->
-  <div id="preloader" class="preloader">
-    <img src="./images/logo.jpg" alt="Messano Tattoo" class="preloader__logo">
+
+  <!-- ═══ PRELOADER ═══ -->
+  <div id="preloader" class="preloader hidden">
+    <img src="images/logo.jpg" alt="Messano Tattoo" class="preloader__logo">
   </div>
 
-  <!-- HERO — mesma estrutura, dimensões e posicionamento da referência -->
+  <!-- ═══ HERO ═══ -->
   <section class="hero" id="hero">
     <div class="hero__bg">
-      <img class="hero__video hero__video--desktop" src="./images/202104072159.jpg" alt="">
-      <img class="hero__video hero__video--mobile" src="./images/202104072159.jpg" alt="">
+      <img class="hero__video hero__video--desktop" src="images/202104072159.jpg" alt="" fetchpriority="high">
+      <img class="hero__video hero__video--mobile" src="images/202104072186.jpg" alt="" fetchpriority="high">
     </div>
     <div class="hero__overlay"></div>
+
     <div class="hero__logo">
-      <img src="./images/logo.jpg" alt="Messano Tattoo">
+      <img src="images/logo.jpg" alt="Messano Tattoo">
     </div>
+
     <div class="hero__content">
       <h1 class="hero__title">Messano Tattoo</h1>
-      <p class="hero__address">Realismo • Preto e Cinza</p>
+      <p class="hero__address">Tatuagem autoral • Projetos personalizados</p>
     </div>
-    <a href="#artistas" class="hero__scroll-arrow" aria-label="Rolar para os trabalhos">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+
+    <a href="#artistas" class="hero__scroll-arrow" aria-label="Scroll para baixo">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6 9l6 6 6-6"></path>
+      </svg>
     </a>
   </section>
 
-  <!-- PORTFÓLIO — mantém a grade original de três colunas -->
+  <!-- ═══ ARTISTS ═══ -->
   <section class="section section--artists" id="artistas">
     <div class="section__inner">
       <div class="section__label-bar reveal-on-scroll">
         <div class="section__label-line"></div>
-        <span class="section__label">Trabalhos</span>
+        <span class="section__label">Artistas</span>
         <div class="section__label-line"></div>
       </div>
+
       <div class="artists__grid">
         <div class="artist" data-artist="realismo">
-          <div class="artist__photo">
-            <img src="./images/202209220543T.jpg" alt="Tatuagem autoral em realismo" loading="lazy">
-            <div class="artist__photo-overlay"><button class="artist__view-btn" data-artist="realismo" type="button">Ver Galeria</button></div>
+          <div class="artist__photo" data-lightbox>
+            <img src="images/202209220543T.jpg" alt="Realismo" loading="lazy">
+            <div class="artist__photo-overlay">
+              <button class="artist__view-btn" data-artist="realismo">Ver Galeria</button>
+            </div>
           </div>
-          <div class="artist__title-row"><h3 class="artist__name">Realismo</h3></div>
-          <p class="artist__specialty">Preto e cinza</p>
-          <p class="artist__bio">Trabalhos autorais com profundidade, contraste e atenção aos detalhes.</p>
-        </div>
-        <div class="artist" data-artist="blackgrey">
-          <div class="artist__photo">
-            <img src="./images/202209220611T.jpg" alt="Trabalho de tatuagem preto e cinza" loading="lazy">
-            <div class="artist__photo-overlay"><button class="artist__view-btn" data-artist="blackgrey" type="button">Ver Galeria</button></div>
+          <div class="artist__title-row">
+            <h3 class="artist__name">Realismo</h3>
           </div>
-          <div class="artist__title-row"><h3 class="artist__name">Black &amp; Grey</h3></div>
-          <p class="artist__specialty">Sombras e texturas</p>
-          <p class="artist__bio">Composições construídas com luz, sombra e transições suaves.</p>
+          <p class="artist__specialty">Realismo • Preto e cinza</p>
+          <p class="artist__bio">Trabalhos com atenção aos detalhes, profundidade e composição.</p>
         </div>
-        <div class="artist" data-artist="projetos">
-          <div class="artist__photo">
-            <img src="./images/202209220701T.jpg" alt="Projeto personalizado de tatuagem" loading="lazy">
-            <div class="artist__photo-overlay"><button class="artist__view-btn" data-artist="projetos" type="button">Ver Galeria</button></div>
+
+        <div class="artist" data-artist="blackgray">
+          <div class="artist__photo" data-lightbox>
+            <img src="images/202209220611T.jpg" alt="Preto e Cinza" loading="lazy">
+            <div class="artist__photo-overlay">
+              <button class="artist__view-btn" data-artist="blackgray">Ver Galeria</button>
+            </div>
           </div>
-          <div class="artist__title-row"><h3 class="artist__name">Projetos</h3></div>
-          <p class="artist__specialty">Arte personalizada</p>
-          <p class="artist__bio">Cada ideia ganha forma em um projeto pensado para cada pessoa.</p>
+          <div class="artist__title-row">
+            <h3 class="artist__name">Preto e Cinza</h3>
+          </div>
+          <p class="artist__specialty">Black & Grey</p>
+          <p class="artist__bio">Contraste, textura e fluidez em projetos personalizados.</p>
         </div>
-      </div>
-    </div>
+
+        <div class="artist" data-artist="autoral">
+          <div class="artist__photo" data-lightbox>
+            <img src="images/202209220701T.jpg" alt="Projetos Autorais" loading="lazy">
+            <div class="artist__photo-overlay">
+              <button class="artist__view-btn" data-artist="autoral">Ver Galeria</button>
+            </div>
+          </div>
+          <div class="artist__title-row">
+            <h3 class="artist__name">Projetos Autorais</h3>
+          </div>
+          <p class="artist__specialty">Arte exclusiva</p>
+          <p class="artist__bio">Cada projeto começa com uma ideia e ganha forma na pele.</p>
+        </div>
+      </div>    </div>
   </section>
 
-  <!-- IMAGEM DE IMPACTO — proporção e composição da seção original -->
-  <section class="section section--studio" id="sobre">
+  <!-- ═══ O ESTUDIO ═══ -->
+  <section class="section section--studio" id="estudio">
     <div class="studio__bg">
-      <img class="studio__video studio__video--desktop" src="./images/202104072186.jpg" alt="">
-      <img class="studio__video studio__video--mobile" src="./images/202104072186.jpg" alt="">
+      <img class="studio__video studio__video--desktop" src="images/202104072188.jpg" alt="" loading="lazy">
+      <img class="studio__video studio__video--mobile" src="images/202104072199.jpg" alt="" loading="lazy">
       <div class="studio__overlay"></div>
     </div>
     <div class="studio__content reveal-on-scroll">
-      <h2 class="studio__title">Messano Tattoo</h2>
-      <p class="studio__subtitle">Técnica, intenção e identidade em cada projeto</p>
+      <h2 class="studio__title">A Arte</h2>
+      <p class="studio__subtitle">ideias que se transformam em tatuagem</p>
     </div>
   </section>
 
-  <!-- CONTATO — duas colunas e hierarquia visual da referência -->
+  <!-- ═══ CONTACT ═══ -->
   <section class="section section--contact" id="contato">
     <div class="section__inner">
       <div class="section__label-bar reveal-on-scroll">
@@ -98,59 +120,77 @@
         <span class="section__label">Contato</span>
         <div class="section__label-line"></div>
       </div>
+
       <div class="contact__layout">
+        <!-- Left: Info -->
         <div class="contact__info-side reveal-on-scroll">
           <h2 class="contact__heading">Agende sua<br>sessão</h2>
-          <p class="contact__desc">Conte sua ideia e vamos conversar sobre os detalhes da sua próxima tatuagem.</p>
+          <p class="contact__desc">
+            Conte um pouco sobre a tatuagem que deseja fazer. Vou analisar sua ideia e conversar com você sobre o projeto.
+          </p>
           <div class="contact__details">
             <div class="contact__detail">
-              <span class="contact__detail-label">Especialidade</span>
-              <p>Realismo • Preto e cinza</p>
-            </div>
-            <div class="contact__detail">
               <span class="contact__detail-label">Atendimento</span>
-              <p>Com hora marcada</p>
+              <p>Com hora marcada<br>Projetos personalizados</p>
             </div>
             <div class="contact__detail">
-              <span class="contact__detail-label">Projetos</span>
-              <p>Desenvolvidos de forma personalizada.</p>
+              <span class="contact__detail-label">Especialidade</span>
+              <p>Realismo • Preto e cinza<br>Tatuagem autoral</p>
             </div>
-          </div>
+            <div class="contact__detail">
+              <span class="contact__detail-label">Sobre o projeto</span>
+              <p>Envie sua ideia, referências e o local do corpo para iniciar uma conversa.</p>
+            </div>
+          </div>div>
         </div>
+
+        <!-- Right: Form -->
         <div class="contact__form-side reveal-on-scroll">
           <form class="contact__form" id="contactForm">
             <div class="form__group">
               <label class="form__label" for="contactName">Nome</label>
-              <input type="text" id="contactName" class="form__input" placeholder="Seu nome completo" required>
+              <input type="text" id="contactName" class="form__input" placeholder="Seu nome completo" required="">
             </div>
+
             <div class="form__group">
               <label class="form__label" for="contactDesc">Descrição da Tattoo</label>
-              <textarea id="contactDesc" class="form__input form__textarea" placeholder="Descreva sua ideia, tamanho aproximado e local do corpo..." rows="4" required></textarea>
+              <textarea id="contactDesc" class="form__input form__textarea" placeholder="Descreva o que deseja tatuar, tamanho, local do corpo..." rows="4" required=""></textarea>
             </div>
-            <button class="contact__submit" type="submit">Enviar pelo WhatsApp</button>
-            <p class="contact__note">O WhatsApp será aberto para você escolher o contato.</p>
+
+
+
+            <div class="form__group">
+              <button type="submit" class="form__submit">Enviar projeto pelo WhatsApp</button>
+            </div>
           </form>
         </div>
       </div>
     </div>
   </section>
 
+  <!-- ═══ FOOTER ═══ -->
   <footer class="footer">
     <div class="footer__inner">
-      <div class="footer__logo"><img src="./images/logo.jpg" alt="Messano Tattoo"></div>
-      <div class="footer__copy">© 2026 Messano Tattoo. Todos os direitos reservados.</div>
+      <div class="footer__logo">
+        <img src="images/logo.jpg" alt="Messano Tattoo">
+      </div>
+      <div class="footer__copy">
+        © 2026 Messano Tattoo. Todos os direitos reservados.
+      </div>
     </div>
   </footer>
 
-  <!-- Lightbox original -->
+  <!-- ═══ LIGHTBOX ═══ -->
   <div class="lightbox" id="lightbox">
     <button class="lightbox__close" id="lightboxClose" aria-label="Fechar">
-      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 6L6 18M6 6l12 12"></path>
+      </svg>
     </button>
     <img src="" alt="Tatuagem ampliada" id="lightboxImg">
   </div>
 
-  <!-- Modal de galeria original -->
+  <!-- ═══ ARTIST PORTFOLIO MODAL ═══ -->
   <div class="portfolio-modal" id="portfolioModal">
     <div class="portfolio-modal__header">
       <div class="portfolio-modal__artist-info">
@@ -158,11 +198,15 @@
         <span id="portfolioArtistStyle"></span>
       </div>
       <button class="portfolio-modal__close" id="portfolioClose" aria-label="Fechar">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M18 6L6 18M6 6l12 12"></path>
+        </svg>
       </button>
     </div>
     <div class="portfolio-modal__grid" id="portfolioGrid"></div>
   </div>
-  <script src="./script.js"></script>
-</body>
-</html>
+
+  <script src="script.js"></script>
+
+
+</body></html>
