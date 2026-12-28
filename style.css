@@ -1057,35 +1057,9 @@ ul {
   }
 }
 
-/* Ajustes mínimos para substituir os vídeos da referência por fotografias */
-.hero__video,
-.studio__video {
-  object-fit: cover;
-}
-
-/* Botão de contato mantendo a linguagem visual original */
-.contact__submit {
-  width: 100%;
-  padding: 1rem 1.4rem;
-  border: 1px solid var(--gold);
-  background: var(--gold);
-  color: #0a0a0a;
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
-  cursor: pointer;
-  transition: background 0.3s var(--ease), color 0.3s var(--ease), transform 0.3s var(--ease);
-}
-.contact__submit:hover {
-  background: transparent;
-  color: var(--gold);
-  transform: translateY(-2px);
-}
-.contact__note {
-  margin-top: -0.75rem;
-  color: var(--text-muted);
-  font-size: 0.72rem;
-  font-weight: 300;
-}
+/* Imagens locais substituem os vídeos da referência mantendo as mesmas caixas e proporções. */
+.hero__video, .studio__video { display:block; width:100%; height:100%; object-fit:cover; }
+.hero__video--mobile, .studio__video--mobile { display:none; }
+@media (max-width:768px) { .hero__video--desktop, .studio__video--desktop { display:none; } .hero__video--mobile, .studio__video--mobile { display:block; } }
+.form__submit { width:100%; padding:1.15rem 1.5rem; border:1px solid var(--gold); background:var(--gold); color:var(--bg-primary); font-family:var(--font-mono); font-size:.7rem; letter-spacing:.15em; text-transform:uppercase; cursor:pointer; transition:all .3s var(--ease); }
+.form__submit:hover { background:transparent; color:var(--gold); }
