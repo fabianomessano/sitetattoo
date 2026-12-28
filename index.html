@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Messano Tattoo — tatuagem autoral com foco em realismo preto e cinza.">
+  <title>Messano Tattoo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+  <link rel="stylesheet" href="./Gold%20Coast%20Tattoo%20%E2%80%94%20Estudio%20de%20Tatuagem_files/lenis.css">
+  <script src="./Gold%20Coast%20Tattoo%20%E2%80%94%20Estudio%20de%20Tatuagem_files/lenis.min.js.download" defer></script>
+</head>
+<body>
+  <div id="preloader" class="preloader">
+    <img src="./images/logo.jpg" alt="Messano Tattoo" class="preloader__logo">
+  </div>
+
+  <section class="hero" id="hero">
+    <div class="hero__bg"><div class="hero__image"></div></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__logo"><img src="./images/logo.jpg" alt="Messano Tattoo"></div>
+    <div class="hero__content">
+      <h1 class="hero__title">Messano Tattoo</h1>
+      <p class="hero__address">Realismo • Preto e Cinza</p>
+    </div>
+    <a href="#portfolio" class="hero__scroll-arrow" aria-label="Rolar para o portfólio">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"></path></svg>
+    </a>
+  </section>
+
+  <section class="section section--artists" id="portfolio">
+    <div class="section__inner">
+      <div class="section__label-bar reveal-on-scroll">
+        <div class="section__label-line"></div><span class="section__label">Portfólio</span><div class="section__label-line"></div>
+      </div>
+      <div class="artists__grid">
+        <article class="artist" data-lightbox>
+          <div class="artist__photo">
+            <img src="./images/202209220543T.jpg" alt="Trabalho de tatuagem em realismo preto e cinza" loading="lazy">
+            <div class="artist__photo-overlay"><button class="artist__view-btn" type="button">Ver trabalho</button></div>
+          </div>
+          <div class="artist__title-row"><h3 class="artist__name">Realismo</h3></div>
+          <p class="artist__specialty">Preto e cinza</p>
+          <p class="artist__bio">Composição realista, profundidade e atenção aos detalhes.</p>
+        </article>
+        <article class="artist" data-lightbox>
+          <div class="artist__photo">
+            <img src="./images/202209220611T.jpg" alt="Trabalho autoral de tatuagem" loading="lazy">
+            <div class="artist__photo-overlay"><button class="artist__view-btn" type="button">Ver trabalho</button></div>
+          </div>
+          <div class="artist__title-row"><h3 class="artist__name">Arte na pele</h3></div>
+          <p class="artist__specialty">Projetos personalizados</p>
+          <p class="artist__bio">Cada projeto é desenvolvido a partir da ideia e da história de cada pessoa.</p>
+        </article>
+        <article class="artist" data-lightbox>
+          <div class="artist__photo">
+            <img src="./images/202209220701T.jpg" alt="Detalhe de tatuagem em preto e cinza" loading="lazy">
+            <div class="artist__photo-overlay"><button class="artist__view-btn" type="button">Ver trabalho</button></div>
+          </div>
+          <div class="artist__title-row"><h3 class="artist__name">Black &amp; Grey</h3></div>
+          <p class="artist__specialty">Contraste e textura</p>
+          <p class="artist__bio">Sombras, contraste e transições construídas para valorizar a composição.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--studio" id="sobre">
+    <div class="studio__bg"><div class="studio__image"></div><div class="studio__overlay"></div></div>
+    <div class="studio__content reveal-on-scroll">
+      <h2 class="studio__title">Messano Tattoo</h2>
+      <p class="studio__subtitle">Técnica, intenção e identidade em cada projeto</p>
+    </div>
+  </section>
+
+  <section class="section section--contact" id="contato">
+    <div class="section__inner">
+      <div class="section__label-bar reveal-on-scroll">
+        <div class="section__label-line"></div><span class="section__label">Contato</span><div class="section__label-line"></div>
+      </div>
+      <div class="contact__layout">
+        <div class="contact__info-side reveal-on-scroll">
+          <h2 class="contact__heading">Sua ideia.<br>Sua tattoo.</h2>
+          <p class="contact__desc">Conte um pouco sobre o projeto que você deseja realizar. Vamos conversar sobre os detalhes da sua próxima tatuagem.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <span class="contact__detail-label">Especialidade</span>
+              <p>Realismo preto e cinza</p>
+            </div>
+            <div class="contact__detail">
+              <span class="contact__detail-label">Atendimento</span>
+              <p>Com hora marcada</p>
+            </div>
+            <div class="contact__detail">
+              <span class="contact__detail-label">Agendamento</span>
+              <p>Entre em contato para conversar sobre seu projeto.</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact__form-side reveal-on-scroll">
+          <form class="contact__form" id="contactForm">
+            <div class="form__group">
+              <label class="form__label" for="contactName">Nome</label>
+              <input type="text" id="contactName" class="form__input" placeholder="Seu nome" required>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="contactDesc">Descrição da tattoo</label>
+              <textarea id="contactDesc" class="form__input form__textarea" placeholder="Descreva sua ideia, tamanho aproximado e local do corpo..." rows="5" required></textarea>
+            </div>
+            <button class="contact__submit" type="submit">Enviar mensagem</button>
+            <p class="contact__note">O WhatsApp será aberto para você escolher o contato.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__logo"><img src="./images/logo.jpg" alt="Messano Tattoo"></div>
+      <div class="footer__copy">© 2026 Messano Tattoo. Todos os direitos reservados.</div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Fechar">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"></path></svg>
+    </button>
+    <img src="" alt="Tatuagem ampliada" id="lightboxImg">
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
