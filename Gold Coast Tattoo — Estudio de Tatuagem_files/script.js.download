@@ -236,8 +236,7 @@ document.addEventListener('DOMContentLoaded', () => {
       let message = `Oi! Meu nome é ${name}.\n\n`;
       message += `Gostaria de agendar uma tattoo com a seguinte ideia:\n${desc}`;
 
-      const url = `https://wa.me/${artistPhone}?text=${encodeURIComponent(message)}`;
-      window.open(url, '_blank');
+      alert('Link fictício para demonstração. O WhatsApp será configurado depois.');
     });
   });
 
