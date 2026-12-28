@@ -2,62 +2,202 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#090909">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080808">
 <meta name="description" content="Messano Tattoo — tatuagem autoral com foco em realismo preto e cinza.">
 <title>Messano Tattoo</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--black:#090909;--white:#f2f0eb;--gold:#b99a68;--gray:#aaa69f;--display:'Cormorant Garamond',serif;--sans:'Montserrat',sans-serif}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--black);color:var(--white);font-family:var(--sans)}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}
-.hero{height:100svh;min-height:620px;max-height:1000px;position:relative;display:grid;place-items:center;overflow:hidden;background:#111}
-.hero-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 35%;filter:grayscale(100%);opacity:.58}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.2),rgba(0,0,0,.15) 40%,rgba(0,0,0,.82))}
-.hero-brand{position:relative;z-index:1;width:min(460px,72vw);text-align:center}.hero-brand img{width:100%;max-height:260px;object-fit:contain;mix-blend-mode:screen}.hero-brand p{font-size:10px;letter-spacing:.42em;text-transform:uppercase;color:#e3ded4;margin:28px 0 0}
-.section{padding:100px max(6vw,24px)}.section-title{text-align:center;margin:0 auto 58px}.section-title small{font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold)}.section-title h2{font:500 clamp(48px,7vw,82px)/.95 var(--display);margin:15px 0 0;text-transform:uppercase}
-.artists{background:#111}.artist{max-width:1120px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:stretch;background:#171717}.artist-photo{min-height:560px;position:relative}.artist-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:grayscale(100%)}.artist-info{padding:clamp(34px,6vw,82px);display:flex;flex-direction:column;justify-content:center}.artist-info h3{font:600 clamp(58px,7vw,88px)/.9 var(--display);text-transform:uppercase;margin:0 0 15px}.artist-style{color:var(--gold);font:italic 22px var(--display)}.artist-info p{color:#bcb8b1;font-size:12px;line-height:2;margin:26px 0 34px;max-width:390px}.outline-link{align-self:flex-start;border:1px solid rgba(185,154,104,.75);padding:15px 24px;font-size:9px;letter-spacing:.22em;text-transform:uppercase;transition:.25s}.outline-link:hover{background:var(--gold);color:#111}
-.visual-break{height:390px;position:relative;overflow:hidden}.visual-break img{width:100%;height:100%;object-fit:cover;filter:grayscale(100%);opacity:.68}.visual-break:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.55),rgba(0,0,0,.08),rgba(0,0,0,.55))}
-.studio{background:#eae7e0;color:#171615}.studio-inner{max-width:1160px;margin:auto;display:grid;grid-template-columns:.9fr 1.1fr;gap:7%;align-items:center}.studio-copy small{font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#8d7047}.studio-copy h2{font:500 clamp(52px,7vw,88px)/.88 var(--display);text-transform:uppercase;margin:20px 0 28px}.studio-copy p{font-size:12px;line-height:2;color:#5e5a54;max-width:400px}.studio-photo{height:470px;overflow:hidden}.studio-photo img{width:100%;height:100%;object-fit:cover;filter:grayscale(100%)}
-.contact{background:#0b0b0b}.contact-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:.8fr 1.2fr;gap:10%}.contact-copy small{font-size:10px;letter-spacing:.35em;text-transform:uppercase;color:var(--gold)}.contact-copy h2{font:500 clamp(52px,7vw,86px)/.9 var(--display);text-transform:uppercase;margin:20px 0}.contact-copy p{font-size:12px;line-height:2;color:var(--gray);max-width:330px}.form{display:grid;grid-template-columns:1fr 1fr;gap:25px 20px}.field{display:flex;flex-direction:column;gap:10px}.field.full{grid-column:1/-1}.field label{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}.field input,.field textarea{width:100%;border:0;border-bottom:1px solid #555;background:transparent;padding:12px 0;color:white;font:12px var(--sans);outline:none;border-radius:0}.field textarea{min-height:100px;resize:vertical}.field input:focus,.field textarea:focus{border-color:var(--gold)}.submit{justify-self:start;border:1px solid var(--gold);background:var(--gold);color:#111;padding:16px 25px;font:600 9px var(--sans);letter-spacing:.2em;text-transform:uppercase;cursor:pointer}.status{grid-column:1/-1;color:var(--gray);font-size:11px;line-height:1.7;margin:0}
-.footer{border-top:1px solid #292929;padding:28px 6%;display:flex;align-items:center;justify-content:space-between;gap:20px}.footer img{width:74px;height:48px;object-fit:contain}.footer span{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:#888}
-@media(max-width:760px){.section{padding:76px 22px}.artist{grid-template-columns:1fr}.artist-photo{min-height:430px}.artist-info{padding:38px 28px 46px}.visual-break{height:290px}.studio-inner,.contact-inner{grid-template-columns:1fr;gap:35px}.studio-photo{height:350px}.form{grid-template-columns:1fr}.field.full,.submit,.status{grid-column:1}.footer{padding:24px 22px}}
-@media(max-width:440px){.hero{min-height:570px}.hero-brand{width:78vw}.hero-brand p{font-size:8px;letter-spacing:.3em}.artist-photo{min-height:350px}.artist-info h3{font-size:66px}.visual-break{height:240px}.studio-photo{height:290px}}
+:root{--black:#080808;--paper:#f1eee8;--muted:#a6a19a;--accent:#b7a17d;--display:"Playfair Display",Georgia,serif;--body:"DM Sans",Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--black);color:var(--paper);font-family:var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block;width:100%}
+button,input,textarea{font:inherit}
+.hero{height:100svh;min-height:620px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;background:#080808}
+.hero-media{position:absolute;inset:0}
+.hero-media img{height:100%;object-fit:cover;object-position:center 38%;filter:grayscale(1);opacity:.54}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25),rgba(0,0,0,.08) 48%,rgba(0,0,0,.78))}
+.hero-content{position:relative;z-index:1;width:min(570px,82vw);text-align:center;padding:30px}
+.hero-logo{width:min(390px,72vw);max-height:230px;object-fit:contain;margin:0 auto 30px}
+.hero-content h1{font:500 clamp(34px,5vw,58px)/1.08 var(--display);letter-spacing:.07em;text-transform:uppercase;margin:0}
+.hero-content p{font-size:10px;letter-spacing:.32em;text-transform:uppercase;color:#d1cbc1;margin:20px 0 0}
+.hero-address{position:absolute;z-index:2;bottom:35px;left:20px;right:20px;text-align:center;font-size:9px;letter-spacing:.24em;text-transform:uppercase;color:#d1cbc1}
+.artists{padding:105px 6vw 120px;background:#0b0b0b}
+.section-heading{text-align:center;margin:0 auto 62px}
+.section-heading .eyebrow,.eyebrow{display:block;font-size:9px;letter-spacing:.34em;text-transform:uppercase;color:var(--accent)}
+.section-heading h2{font:500 clamp(43px,6vw,72px)/1.05 var(--display);text-transform:uppercase;margin:14px 0 0}
+.artist-grid{max-width:1240px;margin:auto;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.artist-card{position:relative;min-height:590px;background:#171717;overflow:hidden}
+.artist-image{height:390px;overflow:hidden;background:#171717}
+.artist-image img{height:100%;object-fit:cover;filter:grayscale(1);transition:transform .7s ease}
+.artist-card:hover .artist-image img{transform:scale(1.045)}
+.artist-details{padding:25px 25px 30px;text-align:center}
+.artist-details h3{font:500 clamp(32px,3.3vw,43px)/1 var(--display);text-transform:uppercase;margin:0 0 10px}
+.artist-style{font:italic 17px var(--display);color:var(--accent)}
+.artist-details p{max-width:330px;margin:15px auto 22px;color:#aaa49c;font-size:11px;line-height:1.9}
+.gallery-link{display:inline-block;border:1px solid rgba(183,161,125,.75);padding:12px 23px;font-size:8px;letter-spacing:.22em;text-transform:uppercase;transition:background .25s,color .25s}
+.gallery-link:hover{background:var(--accent);color:#111}
+.film-break{height:min(62vw,620px);min-height:330px;position:relative;overflow:hidden;background:#111}
+.film-break img{height:100%;object-fit:cover;filter:grayscale(1);opacity:.7}
+.film-break:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.35),transparent 50%,rgba(0,0,0,.3))}
+.studio{height:min(65vw,650px);min-height:390px;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;text-align:center;background:#111}
+.studio>img{position:absolute;inset:0;height:100%;object-fit:cover;filter:grayscale(1);opacity:.48}
+.studio:after{content:"";position:absolute;inset:0;background:rgba(0,0,0,.43)}
+.studio-content{position:relative;z-index:1;max-width:850px;padding:40px 24px}
+.studio-content h2{font:500 clamp(48px,8vw,100px)/.98 var(--display);text-transform:uppercase;margin:18px 0}
+.studio-content p{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#d0cbc3}
+.contact{background:#0a0a0a;padding:105px 6vw 110px}
+.contact-wrap{max-width:1200px;margin:auto}
+.contact-title{text-align:center;margin-bottom:62px}
+.contact-title .eyebrow{margin-bottom:16px}
+.contact-title h2{font:500 clamp(48px,7vw,82px)/.95 var(--display);margin:0;text-transform:uppercase}
+.contact-title p{font-size:11px;line-height:1.9;color:#aaa49c;max-width:530px;margin:22px auto 0}
+.contact-columns{display:grid;grid-template-columns:.82fr 1.18fr;gap:9%;align-items:start}
+.contact-info{display:grid;gap:35px;padding-top:8px}
+.info-item{border-bottom:1px solid #333;padding-bottom:23px}
+.info-item h3{font:500 25px var(--display);margin:0 0 10px;color:var(--accent)}
+.info-item p{font-size:11px;line-height:1.9;color:#aaa49c;margin:0}
+.briefing{display:grid;grid-template-columns:1fr 1fr;gap:27px 22px}
+.field{display:flex;flex-direction:column;gap:10px}
+.field.full{grid-column:1/-1}
+.field label{font-size:8px;letter-spacing:.23em;text-transform:uppercase;color:var(--accent)}
+.field input,.field textarea{width:100%;border:0;border-bottom:1px solid #555;border-radius:0;background:transparent;padding:13px 0;color:#f1eee8;font-size:11px;outline:none}
+.field input:focus,.field textarea:focus{border-color:var(--accent)}
+.field textarea{min-height:110px;resize:vertical}
+.send-label{grid-column:1/-1;font-size:8px;letter-spacing:.23em;text-transform:uppercase;color:var(--accent);margin:5px 0 -12px}
+.artist-choice{grid-column:1/-1;display:flex;align-items:center;gap:17px;border:1px solid #4a443b;padding:13px 16px;max-width:330px}
+.artist-choice img{width:58px;height:58px;object-fit:cover;filter:grayscale(1)}
+.artist-choice strong{display:block;font:500 23px var(--display)}
+.artist-choice span{font-size:9px;color:#aaa49c}
+.send-button{grid-column:1/-1;justify-self:start;border:1px solid var(--accent);background:var(--accent);color:#111;padding:16px 26px;font-size:8px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;cursor:pointer}
+.send-button:hover{background:transparent;color:var(--accent)}
+.form-note{grid-column:1/-1;margin:0;color:#888;font-size:9px;line-height:1.8}
+.footer{border-top:1px solid #292929;padding:28px 6vw;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.footer-logo{width:85px;height:48px;object-fit:contain}
+.footer span{font-size:8px;letter-spacing:.16em;text-transform:uppercase;color:#85817a}
+.gallery-dialog{width:min(1100px,94vw);max-height:90vh;border:1px solid #3a352d;background:#0b0b0b;color:var(--paper);padding:26px}
+.gallery-dialog::backdrop{background:rgba(0,0,0,.88)}
+.dialog-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.dialog-head h2{font:500 34px var(--display);margin:0;text-transform:uppercase}
+.dialog-close{border:1px solid #777;background:transparent;color:white;padding:9px 14px;cursor:pointer}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;overflow:auto;max-height:72vh}
+.gallery-grid img{height:260px;object-fit:cover;filter:grayscale(1)}
+@media(max-width:850px){.artist-grid{grid-template-columns:1fr;max-width:560px;gap:28px}.artist-card{min-height:0}.artist-image{height:470px}.contact-columns{grid-template-columns:1fr;gap:55px}.contact-info{grid-template-columns:repeat(3,1fr);gap:18px}.info-item{padding-bottom:18px}}
+@media(max-width:560px){.hero{min-height:570px}.hero-content{padding:15px}.hero-address{bottom:22px;font-size:8px;line-height:1.8}.artists,.contact{padding:78px 20px}.section-heading{margin-bottom:38px}.artist-image{height:390px}.film-break{height:310px;min-height:0}.studio{height:390px;min-height:0}.contact-title{margin-bottom:45px}.contact-info{grid-template-columns:1fr;gap:22px}.briefing{grid-template-columns:1fr;gap:24px}.field.full,.send-label,.artist-choice,.send-button,.form-note{grid-column:1}.footer{padding:22px 20px}.gallery-dialog{padding:17px}.gallery-grid{grid-template-columns:repeat(2,1fr)}.gallery-grid img{height:190px}}
 </style>
 </head>
 <body>
 <main>
-<section class="hero" id="inicio">
-<img class="hero-photo" src="images/202209220543T.jpg" alt="">
-<div class="hero-brand"><img src="images/logo.jpg" alt="Messano Tattoo"><p>Tatuagem autoral · Realismo preto e cinza</p></div>
-</section>
-<section class="section artists" id="artistas">
-<header class="section-title"><small>Artista</small><h2>Conheça o trabalho</h2></header>
-<article class="artist">
-<div class="artist-photo"><img src="images/202209220701T.jpg" alt="Trabalho de tatuagem de Messano" loading="lazy"></div>
-<div class="artist-info"><h3>Messano</h3><div class="artist-style">Black & Gray · Realismo</div><p>Trabalho autoral com foco em realismo preto e cinza, explorando luz, sombra, textura e profundidade em projetos desenvolvidos individualmente.</p><a class="outline-link" href="#galeria">Ver galeria</a></div>
-</article>
-</section>
-<section class="visual-break" aria-label="Detalhe de tatuagem"><img src="images/202209220611T.jpg" alt="" loading="lazy"></section>
-<section class="section studio" id="atendimento">
-<div class="studio-inner"><div class="studio-copy"><small>Messano Tattoo</small><h2>Um trabalho<br>como nenhum outro.</h2><p>Cada projeto começa com uma conversa. O atendimento é individual, com atenção às referências, à composição e aos detalhes que fazem cada tatuagem ter identidade.</p><p>Atendimento em espaço profissional de tatuagem, mediante agendamento.</p></div><div class="studio-photo"><img src="images/202209220905T.jpg" alt="Detalhe de tatuagem" loading="lazy"></div></div>
-</section>
-<section class="section contact" id="contato">
-<div class="contact-inner"><div class="contact-copy"><small>Contato</small><h2>Agende sua<br>sessão</h2><p>Preencha os dados e conte um pouco sobre a tatuagem que deseja fazer. As informações serão organizadas para iniciar o contato.</p></div>
-<form class="form" id="briefing">
-<div class="field"><label for="nome">Nome</label><input id="nome" name="nome" placeholder="Seu nome completo" autocomplete="name" required></div>
-<div class="field"><label for="contato">Contato</label><input id="contato" name="contato" placeholder="WhatsApp ou e-mail" required></div>
-<div class="field full"><label for="descricao">Descrição da tattoo</label><textarea id="descricao" name="descricao" placeholder="Descreva sua ideia, referências e estilo..." required></textarea></div>
-<div class="field full"><label for="local">Local do corpo / tamanho</label><input id="local" name="local" placeholder="Ex.: braço, 20 cm"></div>
-<button class="submit" type="submit">Copiar briefing</button><p class="status" id="status" aria-live="polite">O resumo será copiado para você compartilhar pelo seu canal de contato.</p>
-</form></div>
-</section>
+  <section class="hero" id="inicio">
+    <div class="hero-media"><img src="images/202209220543T.jpg" alt=""></div>
+    <div class="hero-shade"></div>
+    <div class="hero-content">
+      <img class="hero-logo" src="images/logo.jpg" alt="Messano Tattoo">
+      <h1>Messano Tattoo</h1>
+      <p>Black &amp; Gray · Realismo</p>
+    </div>
+    <div class="hero-address">Tatuagem autoral · Atendimento com agendamento</div>
+  </section>
+
+  <section class="artists" id="artistas">
+    <header class="section-heading"><span class="eyebrow">Conheça o artista</span><h2>Artistas</h2></header>
+    <div class="artist-grid">
+      <article class="artist-card">
+        <div class="artist-image"><img src="images/202209220701T.jpg" alt="Trabalho de tatuagem de Messano" loading="lazy"></div>
+        <div class="artist-details">
+          <h3>Messano</h3>
+          <div class="artist-style">Black &amp; Gray · Realismo</div>
+          <p>Projetos autorais com atenção à composição, às texturas, à luz e à profundidade do realismo preto e cinza.</p>
+          <button class="gallery-link" type="button" id="open-gallery">Ver Galeria</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="film-break" aria-label="Trabalhos Messano Tattoo"><img src="images/202209220611T.jpg" alt="" loading="lazy"></section>
+
+  <section class="studio" id="estudio">
+    <img src="images/202209220905T.jpg" alt="" loading="lazy">
+    <div class="studio-content">
+      <span class="eyebrow">Messano Tattoo</span>
+      <h2>Um trabalho<br>como nenhum outro</h2>
+      <p>Projetos individuais · Realismo preto e cinza</p>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <div class="contact-wrap">
+      <header class="contact-title">
+        <span class="eyebrow">Contato</span>
+        <h2>Agende sua<br>sessão</h2>
+        <p>Preencha os dados abaixo e conte um pouco sobre a tatuagem que deseja fazer.</p>
+      </header>
+      <div class="contact-columns">
+        <div class="contact-info">
+          <div class="info-item"><h3>Atendimento</h3><p>Mediante agendamento.</p></div>
+          <div class="info-item"><h3>Local</h3><p>Atendimento em espaço profissional de tatuagem.</p></div>
+          <div class="info-item"><h3>Especialidade</h3><p>Black &amp; Gray · Realismo.</p></div>
+        </div>
+        <form class="briefing" id="briefing">
+          <div class="field full"><label for="nome">Nome</label><input id="nome" name="nome" type="text" placeholder="Seu nome completo" autocomplete="name" required></div>
+          <div class="field full"><label for="descricao">Descrição da Tattoo</label><textarea id="descricao" name="descricao" placeholder="Descreva sua ideia, referências e local do corpo..." required></textarea></div>
+          <div class="send-label">Enviar para</div>
+          <div class="artist-choice">
+            <img src="images/202209220701T.jpg" alt="">
+            <div><strong>Messano</strong><span>Black &amp; Gray · Realismo</span></div>
+          </div>
+          <button class="send-button" type="submit">Enviar pelo WhatsApp</button>
+          <p class="form-note" id="form-note" aria-live="polite">O WhatsApp será aberto com a mensagem preenchida para você escolher o contato.</p>
+        </form>
+      </div>
+    </div>
+  </section>
 </main>
-<footer class="footer"><a href="#inicio"><img src="images/logo.jpg" alt="Messano Tattoo"></a><span>© <span id="year"></span> Messano Tattoo</span></footer>
+
+<footer class="footer">
+  <a href="#inicio"><img class="footer-logo" src="images/logo.jpg" alt="Messano Tattoo"></a>
+  <span>© <span id="year"></span> Messano Tattoo. Todos os direitos reservados.</span>
+</footer>
+
+<dialog class="gallery-dialog" id="gallery-dialog" aria-label="Galeria Messano Tattoo">
+  <div class="dialog-head"><h2>Galeria</h2><button class="dialog-close" id="close-gallery" type="button">Fechar ×</button></div>
+  <div class="gallery-grid">
+    <img src="images/202104072159.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072186.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072188.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072199.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072218.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072234.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072237.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072238.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072254.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202104072255.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202209220815T.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202209220861T.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202209220874T.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202209220893T.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202209220928T.jpg" alt="Tatuagem Messano" loading="lazy">
+    <img src="images/202209220959T.jpg" alt="Tatuagem Messano" loading="lazy">
+  </div>
+</dialog>
+
 <script>
 document.getElementById('year').textContent=new Date().getFullYear();
-document.getElementById('briefing').addEventListener('submit',async e=>{e.preventDefault();const d=new FormData(e.currentTarget);const msg='MESSANO TATTOO — NOVO PROJETO\nNome: '+d.get('nome')+'\nContato: '+d.get('contato')+'\nDescrição: '+d.get('descricao')+'\nLocal/tamanho: '+d.get('local');const s=document.getElementById('status');try{await navigator.clipboard.writeText(msg);s.textContent='Briefing copiado. Agora é só colar na conversa com Messano Tattoo.'}catch{s.textContent='Não foi possível copiar automaticamente. Copie os dados preenchidos manualmente.'}});
+const gallery=document.getElementById('gallery-dialog');
+document.getElementById('open-gallery').addEventListener('click',()=>gallery.showModal());
+document.getElementById('close-gallery').addEventListener('click',()=>gallery.close());
+gallery.addEventListener('click',event=>{if(event.target===gallery)gallery.close()});
+document.getElementById('briefing').addEventListener('submit',event=>{
+  event.preventDefault();
+  const data=new FormData(event.currentTarget);
+  const message='Olá, Messano! Gostaria de solicitar um orçamento.\n\nNome: '+data.get('nome')+'\nDescrição da tattoo: '+data.get('descricao');
+  document.getElementById('form-note').textContent='Abrindo o WhatsApp com sua solicitação...';
+  window.open('https://wa.me/?text='+encodeURIComponent(message),'_blank','noopener');
+});
 </script>
 </body>
 </html>
