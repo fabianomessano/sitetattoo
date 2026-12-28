@@ -120,44 +120,54 @@ document.addEventListener('DOMContentLoaded', () => {
     eduardo: {
       name: 'Lucas Andrade',
       style: 'Realismo • Blackwork',
-      images: [ './images/202104072159.jpg' ]
+      images: [
+        './images/202104072159.jpg',
+        './images/202104072186.jpg',
+        './images/202104072188.jpg',
+        './images/202104072199.jpg',
+        './images/202104072218.jpg',
+        './images/202104072234.jpg',
+        './images/202104072237.jpg',
+        './images/202104072238.jpg',
+        './images/202104072254.jpg',
+        './images/202104072255.jpg'
+      ]
     },
     darlon: {
       name: 'Darlon Cigano',
       style: 'Black & Gray • Realismo',
       images: [
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.43 (1).webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.43 (2).webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.43.webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.44 (1).webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.44 (2).webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.44 (3).webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.44 (4).webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.44.webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.45 (1).webp',
-        'assets/tattoo-artist-2/WhatsApp Image 2026-03-25 at 14.08.45.webp'
+        './images/202209220543T.jpg',
+        './images/202209220611T.jpg',
+        './images/202209220701T.jpg',
+        './images/202209220815T.jpg',
+        './images/202209220861T.jpg',
+        './images/202209220874T.jpg',
+        './images/202209220893T.jpg',
+        './images/202209220905T.jpg',
+        './images/202209220928T.jpg',
+        './images/202209220959T.jpg'
       ]
     },
     henrique: {
       name: 'Henrique Kabeca',
       style: 'Blackwork • Comics',
       images: [
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.15.56.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.15.57.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.15.57-2.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.15.58.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.15.58-2.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.15.58-3.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.15.59.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.15.59-2.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.16.00.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.16.00-2.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.16.02.jpeg',
-        'assets/tattoo-artist-3/WhatsApp Image 2026-03-27 at 15.16.04.jpeg'
+        './images/202104072159.jpg',
+        './images/202104072186.jpg',
+        './images/202104072188.jpg',
+        './images/202104072199.jpg',
+        './images/202104072218.jpg',
+        './images/202104072234.jpg',
+        './images/202104072237.jpg',
+        './images/202104072238.jpg',
+        './images/202104072254.jpg',
+        './images/202104072255.jpg',
+        './images/202209220543T.jpg',
+        './images/202209220611T.jpg'
       ]
     }
   };
-
   const openPortfolio = (artistKey) => {
     const data = artistData[artistKey];
     if (!data) return;
