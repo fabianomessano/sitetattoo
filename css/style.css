@@ -1,4 +1,129 @@
-/* HERO */
+/* ═══════════════════════════════════════════
+   Messano Tattoo — DESIGN SYSTEM
+   Inspired by bangbangforever.com
+   ═══════════════════════════════════════════ */
+
+/* ── Reset ── */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* Background — dark charcoal/minimalist black */
+  --bg-primary: #0a0a0a;
+  --bg-secondary: #0f0f0f;
+  --bg-card: #141414;
+  --bg-elevated: #1a1a1a;
+
+  /* Text */
+  --text-primary: #f0ece4;
+  --text-secondary: #9aa3b0;
+  --text-muted: #4e5a6a;
+
+  /* Accent — warm gold/amber from flyer */
+  --gold: #d4a632;
+  --gold-dim: rgba(212, 166, 50, 0.08);
+  --gold-glow: rgba(212, 166, 50, 0.15);
+  --green-whatsapp: #25D366;
+
+  /* Borders */
+  --border: rgba(255, 255, 255, 0.07);
+  --border-hover: rgba(255, 255, 255, 0.14);
+
+  /* Typography */
+  --font-display: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+
+  /* Sizing */
+  --max-width: 1240px;
+  --section-padding: clamp(6rem, 12vh, 10rem);
+
+  /* Ease */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-primary);
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  overscroll-behavior-y: none;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+  transition: color 0.3s var(--ease);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  list-style: none;
+}
+
+/* ═══════════════════════════════════════════
+   PRELOADER
+   ═══════════════════════════════════════════ */
+.preloader {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  background-color: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 1.2s cubic-bezier(0.16, 1, 0.3, 1), visibility 1.2s;
+}
+
+.preloader.hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+.preloader__logo {
+  width: clamp(60px, 10vw, 100px);
+  height: auto;
+  animation: pulse-logo 2s infinite ease-in-out;
+}
+
+@keyframes pulse-logo {
+  0% {
+    opacity: 0.2;
+    transform: scale(0.95);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.1);
+  }
+
+  100% {
+    opacity: 0.2;
+    transform: scale(0.95);
+  }
+}
+
+/* ═══════════════════════════════════════════
+   HERO — Bang Bang Style
+   ═══════════════════════════════════════════ */
 .hero {
   position: relative;
   height: 100dvh;
@@ -191,12 +316,17 @@
 }
 
 .artist {
-  opacity: 0;
-  transform: translateY(30px);
+  opacity: 1;
+  transform: translateY(0);
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
 
-.artist.visible {
+.js-reveal .artist {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.js-reveal .artist.visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -817,12 +947,17 @@
    REVEAL ANIMATIONS
    ═══════════════════════════════════════════ */
 .reveal-on-scroll {
-  opacity: 0;
-  transform: translateY(25px);
+  opacity: 1;
+  transform: translateY(0);
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
 
-.reveal-on-scroll.visible {
+.js-reveal .reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(25px);
+}
+
+.js-reveal .reveal-on-scroll.visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -932,27 +1067,26 @@
   }
 }
 
-/* Messano Tattoo — fundos locais, sem player ou dependência da referência */
+/* Galeria: camada e controles independentes do restante do site. */
+#portfolioModal { z-index: 10000; }
+#portfolioModal.active { display: flex !important; visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; }
+#portfolioModal:not(.active) { visibility: hidden; }
+#portfolioGrid .gallery__item { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+#portfolioGrid .gallery__item img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.artist__photo-overlay { pointer-events: none; }
+.artist__view-btn { pointer-events: auto; position: relative; z-index: 2; }
+
+
+/* Messano Tattoo: fundos substitutos locais para os vídeos removidos.
+   Mantém intacta a composição, tipografia, espaçamentos e responsividade originais. */
 .hero__bg {
   background:
-    linear-gradient(180deg, rgba(5,5,5,.48), rgba(5,5,5,.78)),
-    url("../images/202104072159.jpg") center 42% / cover no-repeat;
+    linear-gradient(180deg, rgba(10,10,10,.48) 0%, rgba(10,10,10,.32) 40%, rgba(10,10,10,.62) 72%, rgba(10,10,10,.96) 100%),
+    url("../images/202104072159.jpg") center 38% / cover no-repeat;
 }
-.hero__bg::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: radial-gradient(ellipse at center, transparent 5%, rgba(0,0,0,.48) 100%);
-}
-.hero__video, .studio__video { display: none !important; }
 .studio__bg {
   background:
-    linear-gradient(0deg, rgba(10,10,10,.96), rgba(10,10,10,.62), rgba(10,10,10,.94)),
+    linear-gradient(0deg, rgba(10,10,10,1) 0%, rgba(10,10,10,.45) 50%, rgba(10,10,10,1) 100%),
     url("../images/202209220543T.jpg") center 42% / cover no-repeat;
 }
-.hero__logo img, .footer__logo img, .preloader__logo {
-  max-width: min(42vw, 180px);
-  max-height: 150px;
-  object-fit: contain;
-}
-.artist__photo img { object-fit: cover; }
+.hero__video, .studio__video { display: none !important; }
