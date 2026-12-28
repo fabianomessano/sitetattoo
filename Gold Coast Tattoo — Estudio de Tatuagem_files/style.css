@@ -1066,3 +1066,12 @@ ul {
     flex-direction: column;
   }
 }
+
+/* Galeria: camada e controles independentes do restante do site. */
+#portfolioModal { z-index: 10000; }
+#portfolioModal.active { display: flex !important; visibility: visible !important; opacity: 1 !important; pointer-events: auto !important; }
+#portfolioModal:not(.active) { visibility: hidden; }
+#portfolioGrid .gallery__item { display: block; width: 100%; padding: 0; border: 0; background: transparent; cursor: zoom-in; }
+#portfolioGrid .gallery__item img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.artist__photo-overlay { pointer-events: none; }
+.artist__view-btn { pointer-events: auto; position: relative; z-index: 2; }
