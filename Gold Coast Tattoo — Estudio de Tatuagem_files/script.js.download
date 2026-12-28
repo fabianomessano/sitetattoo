@@ -120,19 +120,7 @@ document.addEventListener('DOMContentLoaded', () => {
     eduardo: {
       name: 'Lucas Andrade',
       style: 'Realismo • Blackwork',
-      images: [
-        'assets/tattoo-artist-1/cachorro.webp',
-        'assets/tattoo-artist-1/macaco.webp',
-        'assets/tattoo-artist-1/mulher1.webp',
-        'assets/tattoo-artist-1/mulher2.webp',
-        'assets/tattoo-artist-1/mulher3.webp',
-        'assets/tattoo-artist-1/mulher4.webp',
-        'assets/tattoo-artist-1/mulher5.webp',
-        'assets/tattoo-artist-1/mulher6.webp',
-        'assets/tattoo-artist-1/polvo.webp',
-        'assets/tattoo-artist-1/porco.webp',
-        'assets/tattoo-artist-1/urso1.webp'
-      ]
+      images: [ './images/202104072159.jpg' ]
     },
     darlon: {
       name: 'Darlon Cigano',
@@ -222,6 +210,11 @@ document.addEventListener('DOMContentLoaded', () => {
       const desc = document.getElementById('contactDesc').value.trim();
       const artistPhone = btn.getAttribute('data-phone');
       const artistName = btn.getAttribute('data-name');
+
+      if (!artistPhone || artistPhone === 'N/A') {
+        alert('Perfil fictício para demonstração. O contato será configurado depois.');
+        return;
+      }
 
       // Validate
       if (!name || !desc) {
