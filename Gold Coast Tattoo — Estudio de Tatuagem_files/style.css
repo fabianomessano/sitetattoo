@@ -947,12 +947,17 @@ ul {
    REVEAL ANIMATIONS
    ═══════════════════════════════════════════ */
 .reveal-on-scroll {
-  opacity: 0;
-  transform: translateY(25px);
+  opacity: 1;
+  transform: translateY(0);
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
 
-.reveal-on-scroll.visible {
+.js-reveal .reveal-on-scroll {
+  opacity: 0;
+  transform: translateY(25px);
+}
+
+.js-reveal .reveal-on-scroll.visible {
   opacity: 1;
   transform: translateY(0);
 }
