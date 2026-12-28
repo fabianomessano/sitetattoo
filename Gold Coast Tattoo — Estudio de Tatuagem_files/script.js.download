@@ -67,6 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }, observerOptions);
 
   document.querySelectorAll('.artist').forEach(el => revealObserver.observe(el));
+  document.documentElement.classList.add('js-reveal');
 
   document.querySelectorAll('.gallery__item').forEach(el => {
     el.classList.add('reveal-on-scroll');
@@ -117,8 +118,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const artistData = {
     eduardo: {
-      name: 'Eduardo Meca',
-      style: 'Neo Tradicional • Realismo',
+      name: 'Lucas Andrade',
+      style: 'Realismo • Blackwork',
       images: [
         'assets/tattoo-artist-1/cachorro.webp',
         'assets/tattoo-artist-1/macaco.webp',
