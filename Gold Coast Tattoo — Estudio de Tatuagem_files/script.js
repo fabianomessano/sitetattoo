@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════
-   GOLD COAST TATTOO — INTERACTIONS
+   Messano Tattoo — INTERACTIONS
    ═══════════════════════════════════════════ */
 
 document.addEventListener('DOMContentLoaded', () => {
