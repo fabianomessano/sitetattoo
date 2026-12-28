@@ -316,12 +316,17 @@ ul {
 }
 
 .artist {
-  opacity: 0;
-  transform: translateY(30px);
+  opacity: 1;
+  transform: translateY(0);
   transition: opacity 0.9s var(--ease), transform 0.9s var(--ease);
 }
 
-.artist.visible {
+.js-reveal .artist {
+  opacity: 0;
+  transform: translateY(30px);
+}
+
+.js-reveal .artist.visible {
   opacity: 1;
   transform: translateY(0);
 }
