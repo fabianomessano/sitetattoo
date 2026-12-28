@@ -1057,54 +1057,35 @@ ul {
   }
 }
 
-/* Messano: substituição dos vídeos da referência por fotografias próprias */
-.hero__image,
-.studio__image {
-  position: absolute;
-  inset: 0;
-  background-position: center;
-  background-size: cover;
-  background-repeat: no-repeat;
+/* Ajustes mínimos para substituir os vídeos da referência por fotografias */
+.hero__video,
+.studio__video {
+  object-fit: cover;
 }
-.hero__image {
-  background-image: url("./images/202104072159.jpg");
-  filter: grayscale(60%) brightness(0.5);
-  transform: scale(1.08);
-}
-.studio__image {
-  background-image: url("./images/202104072186.jpg");
-  filter: grayscale(40%) brightness(0.6);
-  transform: scale(1.08);
-}
-.hero__logo img {
-  max-width: min(34vw, 260px);
-  max-height: clamp(80px, 14vh, 160px);
-  object-fit: contain;
-}
-.artist__photo img { filter: grayscale(20%); }
+
+/* Botão de contato mantendo a linguagem visual original */
 .contact__submit {
   width: 100%;
+  padding: 1rem 1.4rem;
   border: 1px solid var(--gold);
   background: var(--gold);
   color: #0a0a0a;
-  padding: 1rem 1.25rem;
-  font: 700 0.72rem var(--font-mono);
-  letter-spacing: .18em;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
   cursor: pointer;
-  transition: all .35s var(--ease);
+  transition: background 0.3s var(--ease), color 0.3s var(--ease), transform 0.3s var(--ease);
 }
 .contact__submit:hover {
   background: transparent;
   color: var(--gold);
+  transform: translateY(-2px);
 }
 .contact__note {
+  margin-top: -0.75rem;
   color: var(--text-muted);
-  font: 400 .68rem var(--font-mono);
-  letter-spacing: .06em;
-}
-@media (max-width: 768px) {
-  .hero__image { background-position: 58% center; }
-  .studio__image { background-position: 54% center; }
-  .hero__logo img { max-width: 54vw; }
+  font-size: 0.72rem;
+  font-weight: 300;
 }
